@@ -1,0 +1,329 @@
+{
+  "meta": {
+    "last_updated": "2026-03-28",
+    "update_cycle": "每周更新",
+    "scope": "iQuestLab战略相关AI动态",
+    "category_framework": {
+      "desc": "决策层分类框架——按「这个信息影响哪类决策」分类，而非按技术类型",
+      "categories": [
+        {"key": "frontier_capability", "label": "前沿能力", "desc": "基础模型/架构突破，影响iQuestLab V路线图决策"},
+        {"key": "product_competition", "label": "产品竞争", "desc": "竞品发布/商业化进展，影响enter.pro和代码模型定位"},
+        {"key": "talent_ecosystem", "label": "人才生态", "desc": "顶尖AI研究员就业偏好变化，影响iQuestLab招募"},
+        {"key": "capital_ecosystem", "label": "资本生态", "desc": "AI赛道融资信号，影响坤倪创投判断"},
+        {"key": "regulatory_policy", "label": "监管政策", "desc": "AI治理/数据法规，影响合规成本"},
+        {"key": "quant_ai_application", "label": "量化AI应用", "desc": "AI用于量化策略/因子挖掘，影响九坤量化主业竞争壁垒"}
+      ]
+    }
+  },
+  "weekly_pulse": {
+    "week": "2026-W13",
+    "headline": "DeepSeek V3.2开源 + enter.pro上线 + mHC架构论文 = 九坤AI叙事框架的重构窗口已经打开，但只有4周",
+    "threat_level": "高",
+    "iquest_impact": "结构性：幻方AGI基础架构研究持续领跑；iQuestLab多域能力尚未对外可见；enter.pro上线但未被纳入战略叙事。V2路线图决策窗口2周内，品牌叙事重构窗口4周内（4月25日）。",
+    "competitor_watch": {
+      "phantom_signal": "幻方2025年全年收益56.6%（百亿级第二），AUM 700亿+；年收入约50亿为DeepSeek持续造血；2025年8月「幻方量化总监被查·非法套取券商佣金逾亿元」，内部合规风险暴露——这是九坤的反面参考案例，要求加强内部合规文化；V3.2开源延续生态建设战略，V4研究进行中",
+      "zhipu_update": "智谱AI GLM-Z1（2025-12，HLE 42.8%超GPT-5.1，混合推理）+ GLM-5（2026-Q1，Vibe Coding旗舰）+ GLM-5-Turbo（2026-03-15，OpenClaw深度优化）+ AutoClaw（国内首款一键安装本地OpenClaw客户端，内置50+Skills）；智谱已从GLM-4时代第二梯队跨入第一梯队边缘，Agent生态差异化路线清晰"
+    },
+    "pattern_analysis": {
+      "observed_pattern": "「能力民主化→差异化窗口收窄→数据壁垒价值上升」的加速循环",
+      "mechanism": "每当基础模型能力开源（GPT-4→DeepSeek V3→V3.2），通用能力的竞争优势迅速消失，只有私有数据+特定场景的精调价值才能保持差异化。这个循环正在加速——原来需要6-12个月的能力迁移，现在只需要2-4周。",
+      "what_it_means_for_jiukun": "九坤的核心资产不是「代码模型能力」（已被开源化的基础模型覆盖），而是「10年量化交易数据+因子库+内部验证闭环」——这是无法被开源化的护城河。iQuestLab的战略核心应该是：让这个数据壁垒在AI时代变得更值钱，而不是跟DeepSeek竞争基础模型能力。",
+      "analogy": "就像石油公司不需要发明最好的引擎，但需要确保自己的石油最纯净——九坤的量化数据就是那桶最难被复制的石油。"
+    },
+    "trend_projection": {
+      "6_months": {
+        "title": "基础模型能力趋于均质化",
+        "description": "V3.2/V4级别开源模型普及后，代码生成能力的「性能差异」将缩小到10%以内（对大多数通用任务）。真正的竞争将转移到：①专用数据集质量 ②场景验证闭环速度 ③推理效率（成本）",
+        "implication_for_jiukun": "enter.pro的差异化必须在6个月内确立量化/金融工程场景壁垒，否则会被通用竞品覆盖"
+      },
+      "12_months": {
+        "title": "量化AI因子研发自动化成为行业标配",
+        "description": "Alpha-GPT类工具将在12个月内进入大量量化机构的因子研发流程。最先完成「AI因子研发自动化」基础设施建设的量化机构将建立显著的超额收益生产效率优势。",
+        "implication_for_jiukun": "如果九坤在12个月内未能完成内部量化AI研发流水线，与行业领先者的超额收益代差将扩大"
+      },
+      "24_months": {
+        "title": "AGI能力可能跨过「量化策略零样本有效」门槛",
+        "description": "根据幻方mHC/Engram研究的推进速度，24个月内可能出现能够对金融场景进行有效zero-shot推理的AGI模型。如果这一判断成立，量化机构的核心竞争力将从「谁有更好的因子」转向「谁有更快的策略验证和资金管理能力」。",
+        "implication_for_jiukun": "九坤需要同时在两个赛道准备：①继续深化量化数据壁垒（短期护城河）；②布局AGI在量化场景落地的基础设施（24个月战略期权）"
+      },
+      "key_uncertainty": "DeepSeek V4发布节奏：若V4在2026年H2发布且包含金融推理专项能力，上述所有时间线都将压缩50%。"
+    }
+  },
+  "developments": [
+    {
+      "id": "deepseek-v32",
+      "date": "2026-03",
+      "title": "DeepSeek V3.2-Exp正式发布：MIT协议开源，代码/数学/推理能力全面超越V2",
+      "category": "frontier_capability",
+      "urgency": "立即关注",
+      "urgency_level": 0,
+      "source": "GitHub · HuggingFace · deepseek-ai/DeepSeek-V3.2-Exp · 官方（已核实）",
+      "source_tier": "官方",
+      "verified": true,
+      "summary": "DeepSeek V3.2-Exp已在GitHub和HuggingFace正式发布，MIT开源协议，代码、数学、推理能力相较V2系列显著提升。注意：DeepSeek V4尚未官方发布，任何关于V4的描述均为未经核实的猜测。",
+      "iquest_relevance": {
+        "threat": "V3.2开源意味着任何人都可以在其基础上微调——代码模型的从零训练价值进一步降低，但专用数据微调窗口仍开放",
+        "opportunity": "在V3.2基础上做量化代码专用微调，比从头训练更高效——这是建立差异化护城河的最短路径",
+        "decision_needed": "V2路线图：是否基于V3.2做量化代码专用微调，而非从零训练通用代码模型？2周内需决策"
+      },
+      "decision_fork": {
+        "option_a": "基于V3.2做量化代码专用微调（效率优先）：6-8周上线，差异化来自九坤内部量化数据集",
+        "option_b": "继续从零训练通用代码模型V2（技术主权）：6-12个月周期，但通用能力已被V3.2覆盖",
+        "recommended": "option_a",
+        "reason": "V3.2开源窗口已打开，通用能力追赶无意义；九坤唯一不可复制的资产是内部量化数据，专用微调将其转化为护城河"
+      },
+      "competitor_angle": "V3.2 MIT开源是幻方/DeepSeek的战略性生态动作，真正的研究重心已向mHC/Engram基础架构转移——开源是建立社区影响力的工具，不是终点",
+      "pattern_essence": {
+        "pattern": "基础模型能力加速民主化 → 通用差异化窗口收窄 → 数据+场景壁垒价值上升",
+        "mechanism": "每次开源模型发布（V2→V3→V3.2），市面上所有人都能获得相近的「基础能力」；真正能拉开差距的只剩：①私有数据集质量（九坤的量化交易数据）②场景验证闭环速度（量化策略回测+因子验证流水线）③目标用户对特定场景的信任关系。这个循环正在加速——能力开源周期从12个月压缩到3-6个月。",
+        "analogy": "就像石油精炼技术全球普及后，「谁能采到更好的原油」比「谁有更先进的炼油厂」更重要。九坤的量化数据就是那块更好的原油矿。",
+        "for_jiukun": "V3.2开源带来的正确战略动作不是「跟DeepSeek竞争基础能力」，而是「在V3.2这桶通用汽油里，加入九坤独家的量化金融添加剂」——这是下一个3-6个月内的最高价值行动。"
+      },
+      "trend_projection": {
+        "3_months": "V3.2基础上的垂直领域微调潮出现（类似V2时代的各行业微调竞争），量化金融是其中一个赛道",
+        "6_months": "通用代码生成能力均质化，专用代码助手的价值从「代码生成」转向「场景理解+验证反馈」",
+        "12_months": "基础模型能力已不再是量化AI竞争的核心变量，核心变量转为：数据标注质量 + 场景验证速度 + 用户信任度"
+      },
+      "falsifiable": "如果V3.2在九坤内部量化代码任务上的zero-shot表现已超过IQuest-Coder-V1，说明基础模型能力曲线正在快速覆盖专用模型的价值空间。",
+      "is_new": true,
+      "added_date": "2026-03-28"
+    },
+    {
+      "id": "enter-pro-launch",
+      "date": "2026-Q1",
+      "title": "enter.pro上线：九坤系自研AI应用构建器，对标Lovable/Bolt.new",
+      "category": "product_competition",
+      "urgency": "立即关注",
+      "urgency_level": 0,
+      "source": "enter.pro官网 · 九坤系子公司自研（内部确认）",
+      "source_tier": "内部确认",
+      "verified": true,
+      "summary": "enter.pro是九坤旗下子公司自研的AI应用构建器，用户通过对话即可构建网站和应用（Chat to build websites & apps）。与Lovable、Bolt.new、v0.dev在同一赛道竞争。推测底层使用了IQuest-Coder代码生成能力，但具体架构未公开。",
+      "iquest_relevance": {
+        "threat": "enter.pro所在的AI应用构建器赛道竞争极为激烈（Lovable月收入已超1000万美元），差异化叙事需要明确",
+        "opportunity": "enter.pro是iQuestLab代码生成能力商业化的第一个外部验证场景；成功则证明量化AI能力可以外溢到更大市场",
+        "decision_needed": "enter.pro是否被纳入九坤/iQuestLab对外叙事框架？当前处于低调运营状态，品牌联动策略尚未确认"
+      },
+      "decision_fork": {
+        "option_a": "主动将enter.pro纳入九坤AI商业化叙事（量化AI能力外溢的证明）",
+        "option_b": "保持enter.pro独立低调运营，与九坤品牌隔离（避免失败影响主品牌）",
+        "recommended": "option_a",
+        "reason": "enter.pro的存在填补了「iQuestLab代码能力有哪些实际应用」这一叙事缺口；主动关联在当前品牌重构窗口期价值最大"
+      },
+      "competitor_angle": "Lovable（爱立信系）、Bolt.new（StackBlitz）、v0.dev（Vercel）均已有成熟用户基础；enter.pro需要在差异化上明确——是否有量化/金融垂直场景的专用能力？",
+      "pattern_essence": {
+        "pattern": "「先行者优势」在AI产品市场的半衰期正在缩短",
+        "mechanism": "Lovable/Cursor先发优势来自：①早期用户基础形成的口碑飞轮；②工程师社区的品牌渗透（Product Hunt/HN榜单记忆）；③产品迭代的数据反馈优势。但这些优势的半衰期在AI模型能力快速迭代的背景下比过去更短——当底层模型能力被开源追平后，用户会重新比较产品。这给enter.pro提供了一个关键机会：在底层能力均质化后，凭借差异化场景（量化/金融工程）重新定义竞争维度。",
+        "analogy": "就像乘用车市场里，特斯拉先发优势没能阻止比亚迪在垂直用户群体中建立强势地位——关键是找到那个「垂直用户群」在哪里，而不是跟特斯拉正面竞争。",
+        "for_jiukun": "enter.pro的正确战场不是「AI应用构建器通用市场」（Lovable已占领），而是「量化/金融工程师的专用开发环境」——这是一个从来没有人专门服务过的垂直场景，且九坤有天然的用户洞察和数据优势。"
+      },
+      "trend_projection": {
+        "3_months": "AI应用构建器市场进入增速放缓期，用户开始更看重场景匹配度而非通用生成质量；垂直化竞争加剧",
+        "6_months": "代码生成能力全面均质化，产品差异化重点转向：代码质量审查+量化回测集成+实时调试+团队协作等工程工具维度",
+        "12_months": "主流AI应用构建器将开始推出垂直化版本（金融/医疗/法律）；enter.pro需要在6个月内建立垂直场景壁垒，否则正面竞争将极为困难"
+      },
+      "falsifiable": "如果enter.pro 3个月内日活超过1000，说明代码生成能力的商业化路径验证成立。",
+      "is_new": true,
+      "added_date": "2026-03-28"
+    },
+    {
+      "id": "alpha-gpt-quant",
+      "date": "2026-02-15",
+      "title": "Alpha-GPT：LLM作为量化因子智能体——人机交互式因子挖掘框架",
+      "category": "quant_ai_application",
+      "urgency": "本月内评估",
+      "urgency_level": 1,
+      "source": "arXiv + 知乎量化研究 · 2026-Q1",
+      "source_tier": "行业媒体",
+      "verified": true,
+      "summary": "Alpha-GPT引入LLM通过迭代对话帮助研究员发现新Alpha因子：LLM提出因子想法→人工反馈→LLM完善→生成可执行代码。适用于iTransformer/PatchTST等时序SOTA模型的量化因子挖掘流程。",
+      "iquest_relevance": {
+        "threat": "如果幻方内部已有类似框架，量化AI因子研发速度将大幅提升，九坤传统因子工程的竞争优势被稀释",
+        "opportunity": "IQuest-Coder + 九坤量化因子数据集 = 构建九坤专属量化代码因子智能体的路径，比竞品更具数据壁垒",
+        "decision_needed": "九坤量化代码数据集是否在建设？是否可以为IQuest-Coder提供专用训练数据？"
+      },
+      "decision_fork": {
+        "option_a": "立即启动九坤内部量化代码数据集建设，为Alpha-GPT类工具提供高质量底层数据",
+        "option_b": "先观察Alpha-GPT在学术界的验证进展，等成熟后再跟进",
+        "recommended": "option_a",
+        "reason": "数据集建设是长周期投入，且是九坤不可复制的竞争壁垒来源；越早建设越好"
+      },
+      "competitor_angle": "幻方内部是否已有类似Alpha-GPT框架——目前无公开信号，但资本充裕下大概率在探索；明汯/衍复暂无公开信号",
+      "pattern_essence": {
+        "pattern": "「自然语言 → 量化因子代码」的自动化循环正在形成，改变因子研发速度的结构性变量",
+        "mechanism": "传统量化因子研发：研究员构想（1-2周）→ 代码实现（3-5天）→ 回测验证（1-2天）→ 迭代改进。Alpha-GPT类框架可以把前两步压缩到「对话→代码」的实时循环，速度提升10-20倍。关键不是「LLM会写代码」（这只是工具能力），而是「有多少高质量量化因子代码数据可以用于微调」——数据质量决定结果质量，这才是九坤的护城河所在。",
+        "analogy": "就像电商推荐算法：不是谁有更好的推荐模型，而是谁有更好的用户行为数据。同样的算法，接入京东的购买数据 vs 街边小店的销售记录，效果天差地别。九坤10年的量化因子代码库就是那个「京东购买数据」。",
+        "for_jiukun": "不要等Alpha-GPT框架成熟再行动——数据集建设本身是壁垒，且只有内部数据才能建设，竞争对手无法复制。立即启动量化代码数据集建设，是建立iQuestLab不可替代性的关键行动。"
+      },
+      "trend_projection": {
+        "3_months": "Alpha-GPT类开源实现会出现，降低框架本身的门槛；真正的竞争转向「谁有更好的量化代码训练数据」",
+        "6_months": "前5个完成量化代码数据集建设的机构将形成先发优势；这些机构的因子研发速度将是其他机构的3-5倍",
+        "12_months": "量化AI因子研发自动化成为头部机构的标配工作流；未完成建设的机构进入策略生产效率劣势区间"
+      },
+      "falsifiable": "如果九坤内部已有量化代码数据集并在用于模型微调，这个机会窗口已被九坤捕捉。",
+      "is_new": true,
+      "added_date": "2026-02-15"
+    },
+    {
+      "id": "timesfm-finance",
+      "date": "2026-01-20",
+      "title": "TimesFM 2.0：zero-shot在A股金融数据上的迁移验证窗口",
+      "category": "quant_ai_application",
+      "urgency": "持续关注",
+      "urgency_level": 2,
+      "source": "Google Research arXiv · 内部评估追踪 · 2026-01",
+      "source_tier": "权威媒体",
+      "verified": true,
+      "summary": "TimesFM 2.0在多个金融时序数据集上zero-shot精度比1.0版本提升40%。关键问题：在A股高频数据上的zero-shot迁移效果如何？若通用时序基础模型可有效迁移金融场景，Alpha来源将从「谁有更好的因子」转向「谁能更快适配基础模型」——这是策略架构层的潜在颠覆信号。",
+      "iquest_relevance": {
+        "threat": "若TimesFM可有效迁移A股，九坤传统因子工程的竞争壁垒将被削弱；幻方在时序预测方向有深厚积累，大概率已完成内部评估",
+        "opportunity": "iQuestLab可在TimesFM基础上做A股金融场景fine-tuning，效率高于从头训练；与IQuest-Coder「基础模型+专业微调」思路一致",
+        "decision_needed": "研究团队TimesFM A股评估结论是否已有？迁移效果决定V2是否要集成时序基础模型"
+      },
+      "decision_fork": {
+        "option_a": "优先完成TimesFM A股zero-shot评估（2-3周），再决策是否集成",
+        "option_b": "直接跳过评估，假设可迁移并开始fine-tuning",
+        "recommended": "option_a",
+        "reason": "在不了解迁移效果的情况下投入fine-tuning工程资源是高风险决策；先用2-3周评估再决策成本低"
+      },
+      "competitor_angle": "幻方在时序预测有深厚积累，大概率已完成内部评估；九坤窗口期：本月内完成内部评估",
+      "pattern_essence": {
+        "pattern": "通用时序基础模型的「零样本」能力正在跨越金融场景可用门槛",
+        "mechanism": "TimesFM从1.0到2.0的核心进步：①更大规模的预训练时序数据（覆盖更多领域和频率）；②改进的上下文长度处理（对长周期金融时序更友好）；③zero-shot在OOD（分布外）数据上的鲁棒性提升40%。对量化的含义：历史上量化策略的竞争壁垒之一是「谁有更好的时序预测模型」，如果通用时序基础模型的zero-shot精度已接近专用训练模型，那个壁垒的价值开始下降——真正重要的变成「谁更快地把通用模型用到正确的场景」，以及「谁的回测/执行闭环速度更快」。",
+        "analogy": "就像GPS导航普及后，「记路的能力」不再是核心竞争力，「知道目的地在哪、知道怎么执行」变成了新的核心竞争力。TimesFM是量化场景的「GPS」——它普及后，真正的竞争不再是谁能预测价格，而是谁能更快地把预测转化成收益。",
+        "for_jiukun": "如果TimesFM 2.0的A股zero-shot精度已达到生产可用水平，九坤现有的时序预测方法论需要重新评估——这不是威胁，而是效率提升机会；关键是内部评估要比竞争对手快。"
+      },
+      "trend_projection": {
+        "3_months": "TimesFM在量化社区的测试报告将大量出现；九坤需要在3个月内完成自己的A股评估，否则将在信息层面落后竞争对手",
+        "6_months": "头部量化机构（包括幻方/明汯）大概率已完成时序基础模型评估，部分已集成进因子研发流水线",
+        "12_months": "时序基础模型将成为量化AI研发的「标准组件」，与训练自有时序模型相比，集成速度和成本将是新的竞争指标"
+      },
+      "falsifiable": "九坤研究团队：A股zero-shot测试结果；是否与现有因子体系互补？",
+      "is_new": false,
+      "added_date": "2026-01-20"
+    },
+    {
+      "id": "deepseek-mhc",
+      "date": "2026-01-12",
+      "title": "DeepSeek mHC论文：流形约束超连接，算力节省30-45%，梁文锋署名",
+      "category": "frontier_capability",
+      "urgency": "纳入观察",
+      "urgency_level": 3,
+      "source": "arXiv · 科学网 · 2026-01-12（梁文锋署名）",
+      "source_tier": "权威媒体",
+      "verified": true,
+      "summary": "DeepSeek团队发布mHC论文，在3B/9B/27B模型上实现性能线性扩展且不显著增加算力负担（MMLU-Pro+7%，算力节省30-45%）。梁文锋为作者之一，说明这是幻方优先级极高的研究方向，幻方的研究边界已超出产品竞赛——在做AGI基础架构原创研究。",
+      "iquest_relevance": {
+        "threat": "幻方的研究边界已远超代码生成，在做AGI基础架构。九坤继续在SWE-bench赛道竞争是否错位？",
+        "opportunity": "mHC架构对量化时序模型的效率优化有参考价值；iQuestLab可评估是否在V2中集成类似架构优化",
+        "decision_needed": "iQuestLab是否需要有人专门跟踪幻方/DeepSeek的基础架构研究方向？"
+      },
+      "competitor_angle": "梁文锋直接署名说明这是幻方优先级最高的研究方向之一，不是边缘探索；mHC是DeepSeek AGI主线研究的组成部分",
+      "pattern_essence": {
+        "pattern": "幻方研究边界已超越『产品竞争』进入『AGI基础架构』层，与OpenAI/Anthropic同台竞争",
+        "mechanism": "梁文锋署名mHC论文传递的信号不是『我们有新产品』，而是『我们在定义下一代模型架构』。历史上，能够在基础架构层做原创贡献的机构（Google Brain发明Transformer、DeepMind发明AlphaGo架构），最终获得的不只是技术优势，而是整个行业人才和资本的重力中心。mHC让幻方从『中国量化私募的AI部门』升格为『有资格定义AGI基础架构的研究机构』——这两个身份对人才招募、学术合作、行业话语权的影响是量级差异。对九坤的具体影响：iQuestLab现在的对标是成为『有资格在基础架构层做贡献』的机构，而不只是『有竞争力的代码模型』团队。这是更高阶的定位之争。",
+        "analogy": "就像80年代贝尔实验室发明C语言和Unix——不是因为这能直接卖出去，而是因为谁能发明底层工具，谁就拥有了未来20年的行业影响力。幻方正在做类似的事情。",
+        "for_jiukun": "iQuestLab的多域通用模型研究（生物/金融/电力/数理）本身就包含潜在的基础架构洞察——但外部完全不知道。iQuestLab需要在4月底前发布至少一篇揭示技术深度的公开内容（哪怕是金融时序基础模型的技术博客），这不只是品牌行动，更是对幻方这一定位之争的回应。"
+      },
+      "trend_projection": {
+        "3_months": "mHC被独立复现的可能性约50%；若成功，下一代模型效率基线将显著改变，影响所有模型训练机构的算力分配决策",
+        "6_months": "mHC类架构优化如果被广泛采用，中等规模机构（如iQuestLab）将能以更低成本训练更强模型——算力障碍降低对九坤是利好",
+        "12_months": "若V4集成mHC架构，DeepSeek对通用任务的效率优势将进一步扩大；iQuestLab需要有量化专用方向的架构优化响应"
+      },
+      "falsifiable": "如果mHC被独立复现并广泛应用，将成为下一代模型架构基线；iQuestLab是否会跟进值得关注。",
+      "is_new": false,
+      "added_date": "2026-01-12"
+    },
+    {
+      "id": "deepseek-engram",
+      "date": "2026-02",
+      "title": "DeepSeek Engram记忆架构：长期上下文记忆机制新方向",
+      "category": "frontier_capability",
+      "urgency": "纳入观察",
+      "urgency_level": 3,
+      "source": "arXiv · DeepSeek研究团队 · 2026-02",
+      "source_tier": "权威媒体",
+      "verified": false,
+      "summary": "DeepSeek提出Engram记忆架构，用于解决大模型的长期上下文记忆问题。与mHC架构研究同属DeepSeek AGI基础架构研究方向。对iQuestLab：量化代码助手的「记忆能力」（记住用户历史代码风格、因子库模式）是一个潜在差异化方向。",
+      "iquest_relevance": {
+        "threat": "如果DeepSeek的Engram架构成为下一代模型标配，代码模型记忆能力的门槛将大幅提升",
+        "opportunity": "量化专属代码记忆（因子库、历史策略代码风格）是一个只有九坤能做的差异化能力",
+        "decision_needed": "iQuestLab是否将长期记忆能力纳入V2路线图考量？"
+      },
+      "competitor_angle": "幻方同时推进mHC+Engram两个架构方向，研究广度和深度已对标顶级AI实验室",
+      "pattern_essence": {
+        "pattern": "AI记忆架构是代码助手『个性化』的关键基础——九坤有天然的私有数据优势可在此建立差异化",
+        "mechanism": "当前代码模型的核心限制之一：每次对话都是『失忆的』——不记得用户上周写的因子代码风格、不记得常用的回测框架参数、不记得已验证有效的策略模式。Engram类记忆架构解决的正是这个问题。对量化场景的特殊价值：①量化代码的『个人风格』非常强（因子命名习惯/数据访问模式/回测逻辑偏好）；②历史有效的量化策略代码本身就是宝贵的「记忆资产」；③九坤10年的量化代码库就是最高质量的『外化记忆』。如果iQuestLab能把Engram类记忆架构与九坤量化代码库结合，将创造一个真正个性化的量化代码助手——这是任何通用代码模型都无法复制的差异化。",
+        "analogy": "就像一个新来的实习生（现在的代码模型）vs 做了10年的老研究员（有记忆的量化代码助手）——后者知道『这个策略去年试过失败了』『这类数据有个奇怪的异常值问题』，这些隐性知识才是真正的生产力。",
+        "for_jiukun": "不需要等Engram架构成熟才行动——九坤现在可以做的是：整理内部量化代码库，设计『记忆资产』的结构化格式。当记忆架构成熟时，这个准备工作将成为护城河中最难复制的部分。"
+      },
+      "trend_projection": {
+        "3_months": "Engram类记忆架构的开源实现出现（RAG/外部记忆/内化记忆等方向），竞赛加速",
+        "6_months": "代码助手产品开始分化：通用代码助手 vs 有记忆的个性化代码助手，后者对专业用户的留存率显著更高",
+        "12_months": "量化代码助手若集成记忆架构，将在研究员用户中建立极强的粘性；切换成本将远高于当前无记忆版本"
+      },
+      "falsifiable": "如果Engram架构被独立验证有效，将成为AI应用记忆系统的重要基础组件。",
+      "is_new": false,
+      "added_date": "2026-02"
+    },
+    {
+      "id": "ai-coding-market",
+      "date": "2026-Q1",
+      "title": "AI Coding市场格局：Lovable月收入1000万美元，Cursor ARR超1亿美元",
+      "category": "product_competition",
+      "urgency": "本月内评估",
+      "urgency_level": 1,
+      "source": "TechCrunch · 36氪 · 2026-Q1",
+      "source_tier": "权威媒体",
+      "verified": true,
+      "summary": "AI应用构建器和代码助手市场快速成熟：Lovable月收入超1000万美元；Cursor ARR超1亿美元；GitHub Copilot企业用户超5万家；Bolt.new快速增长。enter.pro进入这个市场面临已有成熟竞品的正面竞争压力。",
+      "iquest_relevance": {
+        "threat": "AI Coding市场竞争格局已经成熟，enter.pro作为后来者需要清晰的差异化定位才能突破",
+        "opportunity": "九坤内部量化工程师用户群体是enter.pro天然的首批验证用户；金融工程/量化场景的专用代码助手是一个细分市场机会",
+        "decision_needed": "enter.pro的差异化定位：通用AI应用构建器 vs 量化/金融工程专用代码助手？"
+      },
+      "competitor_angle": "Lovable/Bolt.new的核心壁垒是用户量和品牌认知；enter.pro如果主打通用市场，在这两个维度均处于劣势；主打量化/金融工程垂直场景，有数据壁垒优势",
+      "falsifiable": "如果enter.pro 6个月内未能在量化/金融工程师群体中建立口碑，通用赛道的竞争将更加困难。",
+      "is_new": false,
+      "added_date": "2026-Q1"
+    },
+    {
+      "id": "logic-rl",
+      "date": "2026-01",
+      "title": "Logic-RL：纯强化学习推理增强，7B模型数据效率提升10倍",
+      "category": "frontier_capability",
+      "urgency": "立即跟进",
+      "urgency_level": 0,
+      "source": "arXiv · DeepSeek相关研究路径 · 2026-01",
+      "source_tier": "权威媒体",
+      "verified": true,
+      "summary": "用纯强化学习（无需SFT冷启动）让7B参数LLM产生可靠逻辑推理链。关键是奖励信号设计（格式奖励+正确性奖励）。比此前需要大量SFT数据的方案数据效率提升约10倍。九坤iQuestLab已复现此路径。",
+      "iquest_relevance": {
+        "threat": "幻方/DeepSeek大概率已跟进此方向；IQuest-Coder如不集成推理增强，将在Coding以外的复杂任务上与o1系列拉开差距",
+        "opportunity": "iQuestLab已复现Logic-RL路径——这是IQuest-Coder V2集成推理增强能力的技术基础",
+        "decision_needed": "IQuest-Coder V2是否将推理增强作为核心差异化方向（对标DeepSeek-R1的量化代码专用版）？"
+      },
+      "decision_fork": {
+        "option_a": "将Logic-RL推理增强作为V2核心能力，打造「量化代码推理模型」定位",
+        "option_b": "V2继续聚焦代码生成（SWE-bench），推理增强作为可选能力",
+        "recommended": "option_a",
+        "reason": "推理能力是当前代码模型的真正代差所在；量化策略开发需要多步推理，这是enter.pro和iQuestLab差异化的关键能力"
+      },
+      "competitor_angle": "幻方大概率已跟进（DeepSeek直接关联研究方向）；明汯/衍复暂无公开信号",
+      "pattern_essence": {
+        "pattern": "推理能力=纯RL+精妙奖励设计，可以低成本复制——这是LLM推理能力民主化的里程碑",
+        "mechanism": "Logic-RL的核心洞察：推理能力的涌现不需要大量有监督的SFT数据，只需要精心设计的奖励函数（格式奖励+正确性奖励）。这意味着：①任何有足够量化代码验证环境的机构都可以用RL训练推理型代码模型；②iQuestLab已复现此路径，技术门槛已打通；③关键是「量化代码的奖励信号设计」——哪些行为该被奖励？这个设计本身是九坤独有的量化专业知识。",
+        "analogy": "就像调鸡尾酒——酒的种类（基础模型能力）人人可以买到，但调酒师对「比例和顺序」的判断（奖励信号设计）才是真正的差异化。九坤拥有的量化专业知识正是那份只有内行人才能写出的「调酒秘方」。",
+        "for_jiukun": "iQuestLab复现Logic-RL路径，下一步关键不是工程实现（已完成），而是回答：「量化代码推理的高质量奖励信号从哪里来？」——九坤10年的因子代码+回测验证结果就是答案。把这个奖励信号设计文档化，是IQuest-Coder V2量化推理能力的核心研究投入。"
+      },
+      "trend_projection": {
+        "3_months": "Logic-RL类方法的量化代码版本复现实验大概率在头部量化机构中启动；这是建立先发优势的关键窗口",
+        "6_months": "首批量化代码推理模型完成内部验证，进入因子研发流水线；模型能否生成「可直接回测的代码」将是差异化的核心衡量指标",
+        "12_months": "量化代码推理能力成为新一代量化AI工具的标配要求；IQuest-Coder V2若集成此能力，将在技术叙事上重建与DeepSeek的差异化定位"
+      },
+      "falsifiable": "Logic-RL复现项目输出成果能否直接用于量化代码推理增强实验？预计需要多少计算资源？",
+      "is_new": true,
+      "added_date": "2026-03-28"
+    }
+  ]
+}

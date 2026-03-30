@@ -1,0 +1,381 @@
+{
+  "meta": {
+    "period": "2026年第13周",
+    "date": "2026-03-28",
+    "updated_by": "参谋台系统",
+    "alert_level": "red",
+    "alert_label": "红色预警"
+  },
+  "insight": {
+    "title": "DeepSeek从代码切入、以通用AGI为使命的布局已经完成——iQuestLab面对的不是一个赛道竞争者，而是整个通用能力天花板的下压",
+    "content": "DeepSeek成立之初（2023年5月）使命即是通用AGI，以代码模型（Coder）为切入口，沿 Coder → V1 → V2（MLA+MoE架构革命）→ V3（671B，媲美GPT-4o）→ R1（推理革命，训练成本560万美元）完成全球顶尖开源通用大模型布局。幻方量化2025年年入约50亿持续造血，R1让全球重新认识「算法效率 > 堆算力」的范式。2026年Q1的mHC+Engram论文是V3/R1之后的下一代架构研究，是同一条AGI主线的延伸，不是「战略转向」。对iQuestLab的真实含义：iQuestLab已在做多域通用模型训练（生物、金融、电力、数理），技术深度是真实的，但对外展示的只有IQuest-Coder代码方向——品牌与实力之间存在巨大落差，这是当前最大的战略浪费，既影响人才招募，也影响商业化叙事。核心战略问题不是「量化代码 vs 通用代码」，而是「iQuestLab的多域通用能力如何转化为九坤量化主业的真实优势，以及如何让外部世界看见这个实力」。",
+    "confidence": "高（DeepSeek历史多源核实）| 中（iQuestLab多域训练基于用户确认，无公开来源）",
+    "confidence_note": "DeepSeek发展历程来自21经济网/51CTO/晚点等多家媒体交叉核实。幻方50亿年收入来自21经济网。iQuestLab多域训练为内部信息，参谋台无法独立核实，标注source_tier=内部确认。",
+    "tag": "AI竞争 · 战略定位",
+    "detail": {
+      "surface": "市场通常把iQuestLab理解为「量化私募的代码AI工具」，IQuest-Coder SWE-bench 76.2%是外界唯一能看到的数据点，低估了真实研究范围。",
+      "structural": "结构性问题有两层：①DeepSeek从来不是「代码竞赛选手」——Coder是入口，V1到R1才是主线，iQuestLab在代码方向的真正竞争者是通用大模型的全面能力提升，不只是DeepSeek-Coder；②iQuestLab多域通用模型能力（生物/金融/电力/数理）外部完全不知道，品牌叙事=「代码模型」，实际能力远超这个定义。两层叠加：对内有能力，对外无品牌，商业化路径未明——enter.pro作为已商业化产品，是能力→产品转化的第一个探索，但还缺乏整体品牌叙事的支撑。",
+      "evidence": [
+        "DeepSeek成立使命：通用AGI · 2023年5月 · 21经济网/晚点（已核实）",
+        "DeepSeek路径：Coder(2023-11)→V1→V2→V3→R1，始终是通用AGI主线 · 多源核实",
+        "幻方量化2025年年入约50亿，收益率56.6% · 21经济网 · 2026-01（已核实）",
+        "R1训练成本560万美元，媲美OpenAI o1 · 多源核实 · 2025-01",
+        "iQuestLab多域通用模型训练（生物/金融/电力/数理）· 用户确认（内部信息，source_tier=内部，未公开）",
+        "IQuest-Coder-V1-40B SWE-bench Verified 76.2%（透明更正后）· iQuestLab · 2026-01（已核实）",
+        "enter.pro已上线：Chat to build websites & apps · 九坤系自研产品（已核实）"
+      ],
+      "cross_stream": "L3 AI研究 × L4 组织人才 × L5 品牌关系：iQuestLab的多域训练能力是招募顶尖AI研究员最强的叙事武器——但外部完全不知道。品牌落差在毕业季（4月底前）必须部分填补，否则等明年。同时enter.pro的商业化进展是「技术→产品」转化的标志性指标，需要纳入追踪。",
+      "falsifiable": "如果2026年清北CMU顶尖AI毕业生对iQuestLab的主动了解意愿仍低于DeepSeek，说明品牌落差持续扩大，需要立刻采取公开动作。如果enter.pro用户数据可量化，且iQuestLab发布多域模型相关技术博客/论文，则品牌叙事转型窗口打开。"
+    }
+  },
+  "actions": [
+    {
+      "id": "p0-algo-compliance",
+      "level": "P0",
+      "workline": "L6",
+      "title": "程序化交易Q1季报合规 · 4月15日截止",
+      "action": "本周内完成：①逐策略核查日均委托笔数是否超2万；②法务起草「变量层描述」等价替换模板（参考宽德/明汯最新版本）；③与合规部确认Q1报告格式和上报渠道",
+      "deadline": "~2026-04-15",
+      "deadline_color": "red",
+      "source": "证监会《程序化交易管理暂行规定》· 2024-08施行",
+      "source_tier": "官方",
+      "verified": true,
+      "detail": {
+        "background": "证监会2024年8月《程序化交易管理暂行规定》施行，Q1程序化交易季报窗口约4月15日截止。变量层描述是本次新规最具争议的条款——若按字面执行，等同于向监管披露核心因子框架。宽德/明汯已采用「等价替换描述」方案，九坤2023版模板对变量层描述缺失。",
+        "structural": "这是本周真正有硬截止日期的P0项。行动分叉：①若等价替换方案合规→本季度采用，建立标准模板；②若合规部认为等价替换有风险→需在截止前与监管窗口沟通确认方向。两条路都需要本周内开始，不能等。",
+        "decision_fork": {
+          "option_a": "采用宽德/明汯等价替换方案 → 本周核实其最新备案文本，法务比对后直接采用",
+          "option_b": "自行设计合规描述方案 → 需要法务+研究团队协作，时间成本高，建议仅在A路不可行时启用",
+          "recommended": "option_a",
+          "reason": "行业头部已有先例，监管未有公开异议，最小成本路径"
+        },
+        "cross_stream": "L6法务合规 × L1量化主业：算法备案格式直接影响策略商业秘密保护程度。",
+        "evidence": [
+          "《程序化交易管理暂行规定》· 证监会官网 · 2024-08施行（已核实）",
+          "九坤现有备案模板版本为2023年Q2，法务确认对变量层描述要求缺失",
+          "宽德/明汯2025年新备案产品采用等价替换描述 · 中基协备案文本 · 2025-Q4"
+        ],
+        "falsifiable": "如果等价替换方案合规，Q1提交后不会收到监管补充说明要求。如果有机构收到问询，说明方案有风险，需立即升级处理。"
+      }
+    },
+    {
+      "id": "p0-iquest-brand",
+      "level": "P0",
+      "workline": "L3",
+      "title": "iQuestLab品牌叙事紧急重构 · 毕业季窗口关闭前",
+      "action": "两周内：①与iQuestLab确认多域模型研究哪些方向可以对外披露；②起草「iQuestLab对外品牌叙事」——从「代码模型」升级为「多域通用AI研究机构」；③制定至少一个公开动作（技术博客/GitHub/学术合作），在4月底前落地",
+      "deadline": "2026-04-25",
+      "deadline_color": "red",
+      "source": "DeepSeek声量溢出效应 · iQuestLab内部研究范围（用户确认）· 2026-W13",
+      "source_tier": "内部确认",
+      "verified": false,
+      "detail": {
+        "background": "iQuestLab实际在做多域通用大模型训练（生物/金融/电力/数理），但外部认知停留在「量化私募的代码工具」。DeepSeek R1在全球AI研究圈已建立极强的品牌认知，顶尖AI毕业生的首选意愿向幻方倾斜。毕业季（4月-6月）是人才品牌的关键窗口期，错过后要等整整一年。",
+        "structural": "品牌叙事落差的代价是双重的：①人才：顶尖AI/ML研究员选择去幻方而不是九坤，不是因为幻方更好，而是因为不知道九坤在做什么；②商业化：enter.pro等产品的叙事缺乏「多域AI能力」的技术背书，商业化故事单薄。公开一个多域研究方向（哪怕只是金融方向）就能改变外部认知。",
+        "decision_fork": {
+          "option_a": "公开生物/金融领域模型研究进展（技术博客 or arXiv论文）→ 直接建立iQuestLab多域研究机构形象",
+          "option_b": "通过iQuestLab独立网站/GitHub organization重新包装现有内容 → 成本低，效果有限但可快速执行",
+          "option_c": "维持现状，专注IQuest-Coder迭代 → 放弃本轮毕业季窗口",
+          "recommended": "option_b（立即执行）+ option_a（本季度推进）",
+          "reason": "B可以本周启动，A需要内部对齐，两者不互斥"
+        },
+        "cross_stream": "L3 AI研究 × L4 组织人才 × L5 品牌关系：这是三条工作线的交叉节点，一个公开动作同时影响招募、品牌、商业化。",
+        "evidence": [
+          "iQuestLab多域通用模型训练（生物/金融/电力/数理）· 用户确认（内部，source_tier=内部，未公开）",
+          "DeepSeek R1全球爆发，幻方对顶尖AI毕业生的吸引力显著提升 · 多源 · 2025-01",
+          "九坤三大实验室（水滴/AI Lab/Data Lab）· 九坤官微 · 2024-12（已核实）",
+          "「九坤并没有推出普及化的AI应用」· 财经媒体评论 · 2025-03（已核实）"
+        ],
+        "falsifiable": "如果iQuestLab在4月底前发布一篇多域研究技术内容，且GitHub Star/行业讨论度有可量化增长，则品牌转型有效。如果保持现状，6月后招募反馈将显示顶尖候选人对iQuestLab认知仍停留在代码工具。"
+      }
+    },
+    {
+      "id": "p1-litigation",
+      "level": "P1",
+      "workline": "L6",
+      "title": "京民终473号诉讼执行跟进",
+      "action": "联系法务确认执行阶段最新动态；评估是否需要更新内部技术秘密保护措施；不需要本周行动，纳入月度法务复盘",
+      "deadline": "月度复盘",
+      "deadline_color": "yellow",
+      "source": "北京法院网公开裁判文书 · 2024年（已进入执行阶段，非本周新发事项）",
+      "source_tier": "官方",
+      "verified": true,
+      "detail": {
+        "background": "（2024）京民终473号案为九坤诉前员工技术秘密侵权案，2024年5月14日北京市高级人民法院二审开庭，已进入执行阶段。这是持续跟踪的法务事项，不是本周新发生的紧急事件。",
+        "structural": "执行阶段的核心问题是：判决要求的技术秘密保护措施是否已在内部全面落实？代码访问权限隔离是否已执行到每个相关研究员？AI时代风险倍增：模型权重、训练数据、量化因子代码均为高价值目标。",
+        "decision_fork": {
+          "option_a": "维持现有执行监控，每月法务复盘一次 → 适用于执行进展正常情况",
+          "option_b": "法院网出现新动态（强制执行/异议）→ 立即升级为P0，本周跟进"
+        },
+        "cross_stream": "L6法务合规 × L4组织人才：案件处置影响内部对「离职会发生什么」的预期，是人才留存的隐性因素。",
+        "evidence": [
+          "（2024）京民终473号，北京市高级人民法院二审，2024-05-14开庭，已进入执行阶段",
+          "第一起诉讼2019年立案，2020年8月主动撤诉，疑似和解未公开"
+        ],
+        "falsifiable": "如果执行阶段出现新动态（强制执行申请、被告方异议），则升级为P0。3个月内北京法院网无新公告=暂无紧迫性。"
+      }
+    },
+    {
+      "id": "p2-kuande-channel",
+      "level": "P2",
+      "workline": "L1",
+      "title": "宽德渠道侵蚀响应",
+      "action": "确认A500策略渠道推介话术已更新；评估是否需要主动联系头部渠道商说明九坤产品差异",
+      "deadline": "本月",
+      "deadline_color": "orange",
+      "source": "中基协备案数据 · 宽德2025年76只 · 规模冲击预估600亿",
+      "source_tier": "官方数据",
+      "verified": true,
+      "detail": {
+        "background": "宽德2025年备案76只，其中约68只为同一底层策略的渠道定制包装，真正新策略约8只。渠道商货架占位已完成，渠道销售面对76:3的数量对比时，直觉会优先推介宽德。",
+        "structural": "九坤A500策略质量优于宽德包装产品，但质量优势在渠道一线销售层面是无效的——除非话术更新、渠道关系维护到位。",
+        "decision_fork": {
+          "option_a": "更新话术 + 主动拜访头部渠道商 → 主动防御，成本适中",
+          "option_b": "仅更新话术 → 被动防御，成本低，但渠道关系维护效果有限"
+        },
+        "cross_stream": "L1量化主业 × L5品牌关系：渠道话术更新是品牌传播链最后一公里。",
+        "evidence": [
+          "宽德2025年76只备案，68只估算为渠道包装 · 中基协 · 2025年全年",
+          "九坤2025年仅备案3只，全为A500指数增强",
+          "部分渠道销售仍在用2022年中小票叙事推介九坤产品 · 行业交流 · 2026-Q1"
+        ],
+        "falsifiable": "如果宽德2026年Q1备案产品出现真正差异化策略（不同风格/频率/基准），则威胁升级。如果A500超额持续优于宽德包装产品，质量优势最终会在渠道端体现。"
+      }
+    },
+    {
+      "id": "p2-yuanli-followup",
+      "level": "P2",
+      "workline": "L2",
+      "title": "原力灵机 A+轮后重新评估 · 阿里独家领投后战略价值变化",
+      "action": "阿里独家领投A+轮后格局已变：①评估阿里入局后原力灵机的独立性风险（是否有排他条款）；②联研条款是否在A→A+融资过程中被稀释；③九坤创投在A轮和A+轮已追投，当前持仓比例和浮盈评估",
+      "deadline": "本月",
+      "deadline_color": "yellow",
+      "source": "晚点独家/新浪财经 · 原力灵机A+轮融资（阿里独家）· 2025",
+      "source_tier": "权威媒体",
+      "verified": true,
+      "detail": {
+        "background": "原力灵机天使轮由君联+九坤创投+启明参与，A轮由蔚来资本领投（九坤创投追投），A+轮由阿里巴巴独家领投。从天使到A+，九坤创投已多轮持续追投，但阿里入局改变了原力灵机的战略格局。核心新风险：阿里独家领投通常附带商业合作条款，可能影响原力灵机的独立性以及与九坤的联研关系。",
+        "structural": "阿里独家领投的含义需要验证：①是否有排他性商业合作条款（限制与其他AI平台合作）；②联研条款与阿里的商业协议是否有冲突；③如果原力灵机走向阿里生态，九坤的「战略投资」将逐渐变成「财务投资」——需要重新评估持仓逻辑。",
+        "decision_fork": {
+          "option_a": "约创始团队确认：阿里条款是否影响联研和独立性 → 本月完成",
+          "option_b": "观察阿里入局后原力灵机的产品方向变化（是否向阿里生态靠拢）→ 季度跟踪"
+        },
+        "cross_stream": "L2科技创投 × L3 AI研究：若联研仍然有效，战略价值成立；若阿里排他导致联研空洞化，应重新定性为纯财务持仓。",
+        "evidence": [
+          "原力灵机A+轮，阿里巴巴独家领投 · 新浪财经/晚点 · 2025（已核实）",
+          "九坤创投天使→A轮追投均参与 · 晚点独家 · 2025（已核实）",
+          "联研条款落地状态：未知（关键信息缺口）"
+        ],
+        "falsifiable": "如果阿里入局无排他条款，联研价值保持，持仓逻辑不变。如果原力灵机2026年发布与阿里云深度绑定的产品，则独立性已受影响，需重新评估。"
+      }
+    }
+  ],
+  "proactive_agenda": {
+    "desc": "参谋台主动议程 — 无需王琛触发，系统主动提醒和追踪的周期性工作",
+    "daily": [
+      {
+        "id": "daily-market-open",
+        "time": "09:00",
+        "trigger": "每个工作日",
+        "title": "A500超额信号扫描",
+        "desc": "扫描前一日A500成分股异动、因子拥挤度变化、北向资金流向。若超额偏差超阈值，主动推送预警。",
+        "output": "晨报卡片：今日量化主业风险提示（超阈值才发，无异常静默）",
+        "workline": "L1",
+        "status": "active"
+      },
+      {
+        "id": "daily-deepseek-monitor",
+        "time": "09:30",
+        "trigger": "每个工作日",
+        "title": "DeepSeek/幻方信号监测",
+        "desc": "监控GitHub(DeepSeek)、arXiv(cs.AI/cs.LG)、HuggingFace是否有新模型/论文发布。特别关注：V4预告信号、mHC论文后续进展、梁文锋公开发言。",
+        "output": "发现新信号时立即推送至AI动态；无信号则静默",
+        "workline": "L3",
+        "status": "active"
+      },
+      {
+        "id": "daily-talent-watch",
+        "time": "每周一/三/五",
+        "trigger": "每周三次",
+        "title": "人才信号巡检",
+        "desc": "监控幻方/DeepSeek/大厂招聘页变化；清北/CMU量化/AI岗位发布；LinkedIn上九坤核心研究员动态（如关注了幻方页面）。",
+        "output": "发现招募加速或离职信号时推送L4人才预警",
+        "workline": "L4",
+        "status": "active"
+      }
+    ],
+    "weekly": [
+      {
+        "id": "weekly-monday-brief",
+        "day": "周一",
+        "time": "08:00",
+        "title": "本周作战情报包 · 周一主动推送",
+        "desc": "汇总上周末发生的所有重要信号（AI动态/竞对/VC/监管），结合本周intent.md的5个关注点，输出「本周3件必做事项」。无需王琛触发，系统主动生成。",
+        "output": "brief.json更新 + 参谋台红点提醒",
+        "workline": "全部",
+        "status": "active",
+        "auto_check": ["ai_radar", "competitors", "vc_radar", "regulatory"]
+      },
+      {
+        "id": "weekly-wednesday-vc",
+        "day": "周三",
+        "time": "下午",
+        "title": "VC雷达主动尽调提醒",
+        "desc": "检查vc_radar.json中所有prospects的urgency_deadline是否临近（30天内）。对临近deadline的项目主动推送「尽调清单提醒」——提示需要完成的due_diligence_questions。",
+        "output": "待办卡片：本周需推进的创投标的",
+        "workline": "L2",
+        "status": "active"
+      },
+      {
+        "id": "weekly-friday-intent-update",
+        "day": "周五",
+        "time": "17:00",
+        "title": "下周意图模型草稿 · 提前预填",
+        "desc": "基于本周信号变化，自动生成下周intent.md的草稿，标注哪些关注点需要继续跟踪、哪些已结束、哪些需要新增。王琛周五确认5分钟即可完成更新。",
+        "output": "intent草稿 → 发送给王琛确认（而非等周一手动填写）",
+        "workline": "全部",
+        "status": "active"
+      },
+      {
+        "id": "weekly-saturday-report",
+        "day": "周六",
+        "time": "上午",
+        "title": "周报生成 · 六条主线进展回顾",
+        "desc": "汇总本周六条主线（L1-L6）的关键进展：已完成的行动项、新出现的风险信号、下周需要决策的分叉点。不需要王琛输入，系统自动从JSON数据生成周报草稿。",
+        "output": "周报PDF/卡片 + 下周行动清单",
+        "workline": "全部",
+        "status": "active"
+      }
+    ],
+    "monthly": [
+      {
+        "id": "monthly-competitor-update",
+        "day": "每月1日",
+        "title": "竞对图谱月度全量更新",
+        "desc": "检查competitors.json中所有竞对的数据时效性：AUM是否已过期（>90天）、备案数是否已更新、judgment_tracking中falsifiable条件是否已到期需要验证。",
+        "output": "competitors.json更新 + 判断追踪状态标注",
+        "workline": "L1+L4",
+        "status": "active"
+      },
+      {
+        "id": "monthly-portfolio-review",
+        "day": "每月15日",
+        "title": "创投组合月度复盘",
+        "desc": "对portfolio中每个持仓项目进行月度盘点：估值变化、融资进展、联研条款执行状态、pending_action是否已完成。对所有prospects重新评估urgency级别。",
+        "output": "vc_radar.json更新 + 创投月报卡片",
+        "workline": "L2",
+        "status": "active"
+      },
+      {
+        "id": "monthly-intent-health-check",
+        "day": "每月末",
+        "title": "意图模型健康度检查",
+        "desc": "统计本月intent.md被实际执行的次数；对比实际行动vs意图对齐度；识别哪些关注点反复出现但没有实质推进（系统性阻塞）。",
+        "output": "意图执行率报告 → 辅助优化下月关注点设定",
+        "workline": "全部",
+        "status": "active"
+      }
+    ],
+    "event_triggered": [
+      {
+        "id": "trigger-deepseek-release",
+        "trigger": "DeepSeek新模型/论文发布（GitHub/arXiv监控）",
+        "response_time": "4小时内",
+        "title": "DeepSeek发布响应包",
+        "desc": "新版本发布后4小时内完成：①技术能力评估（与iQuestLab的能力差距变化）；②对V2路线图决策的影响；③对王琛的一句话判断推送。",
+        "workline": "L3+L4"
+      },
+      {
+        "id": "trigger-competitor-filing",
+        "trigger": "宽德/衍复新备案超过5只（中基协监控）",
+        "response_time": "当日",
+        "title": "竞对备案异动预警",
+        "desc": "备案激增时分析：策略内容是否差异化、是否有渠道占位意图、对九坤A500渠道资源的潜在影响。",
+        "workline": "L1"
+      },
+      {
+        "id": "trigger-vc-news",
+        "trigger": "具身智能/量化基础设施赛道新融资（36氪/IT桔子监控）",
+        "response_time": "24小时内",
+        "title": "投资机会快评推送",
+        "desc": "新融资出现后快评：是否与九坤investement thesis匹配（协同分≥6）、是否有时间窗口（A轮前接触黄金期）、主动发送给王琛决定是否深入评估。",
+        "workline": "L2"
+      },
+      {
+        "id": "trigger-regulatory-update",
+        "trigger": "证监会/中基协新通知/规则更新",
+        "response_time": "24小时内",
+        "title": "监管变化快评",
+        "desc": "新规发布后快评对九坤策略的直接影响：受影响的策略线、合规截止日期、需要法务确认的灰色地带。",
+        "workline": "L6"
+      }
+    ]
+  },
+  "signals": [
+    {
+      "type": "competitive_ai",
+      "direction": "negative",
+      "content": "DeepSeek完成AGI主线布局（Coder→V1→V2→V3→R1），通用能力持续从下方侵蚀专用模型价值空间",
+      "source": "DeepSeek发展历程 · 多源核实 · 21经济网/晚点/51CTO",
+      "source_tier": "权威媒体",
+      "verified": true,
+      "detail": {
+        "structural": "DeepSeek的战略始终是通用AGI，不是代码专项。iQuestLab面对的竞争压力不是「某个赛道的竞争者更强了」，而是通用能力天花板在持续下压——当V4/下一代模型在生物/金融/数理的zero-shot能力足够强，所有专用模型的差异化空间都会被压缩。iQuestLab的出路是建立基础模型无法替代的数据+场景壁垒（如量化因子代码数据集 + 内部验证闭环）。",
+        "action": "两周内确认iQuestLab品牌叙事方向；同步确认多域模型中哪些方向已有可量化进展。",
+        "falsifiable": "如果DeepSeek下一代模型（V4或等效）在金融/生物域zero-shot能力显著超越iQuestLab专用模型，专用化路径窗口将大幅收窄。"
+      }
+    },
+    {
+      "type": "product",
+      "direction": "positive",
+      "content": "enter.pro已上线：九坤系第一个对外商业化AI产品，「Chat to build websites & apps」定位于AI应用构建器赛道",
+      "source": "enter.pro官网（已核实）",
+      "source_tier": "一手来源",
+      "verified": true,
+      "detail": {
+        "structural": "enter.pro是iQuestLab代码生成能力→商业产品的第一个转化实验。竞品格局（Lovable/Bolt.new/v0.dev）已有成熟玩家，九坤的差异化可能在于底层代码模型质量（IQuest-Coder级别）。但当前缺乏对产品用户规模/商业模式的公开信息，无法评估其竞争地位。",
+        "action": "补充enter.pro产品追踪：用户规模、收入模式、与竞品的差异化定位、iQuestLab技术在其中的实际角色。",
+        "falsifiable": "如果enter.pro在6个月内用户规模突破1万活跃用户，说明IQuest-Coder在C端应用的商业化路径可行。如果增长停滞，需要重新评估产品定位。"
+      }
+    },
+    {
+      "type": "market",
+      "direction": "positive",
+      "content": "A500指数增强赛道快速成为机构配置标配——2026年以来ETF规模超1600亿，量化指增需求旺盛",
+      "source": "中国基金报 / Wind / 排排网 · 2026年初至今",
+      "source_tier": "权威媒体",
+      "verified": true,
+      "detail": {
+        "structural": "A500 ETF规模超1600亿，量化指增产品成为机构标配。九坤A500超额数据是目前最直接的LP沟通武器——但这个窗口期随着更多量化机构入场会逐步收窄。",
+        "action": "本月内将A500近6个月超额数据整理成LP沟通标准材料；在宽德渠道侵蚀加速前主动出击。",
+        "falsifiable": "如果A500超额收益连续两个季度低于行业均值，顺风期结束，需调整叙事。"
+      }
+    },
+    {
+      "type": "vc",
+      "direction": "warning",
+      "content": "原力灵机A+轮阿里独家领投后格局改变——联研战略价值需重新验证",
+      "source": "晚点独家/新浪财经 · 2025（已核实）",
+      "source_tier": "权威媒体",
+      "verified": true,
+      "detail": {
+        "structural": "阿里独家领投通常附带深度商业合作条款，可能影响原力灵机的独立性。九坤创投已多轮追投（天使→A），当前持仓具有一定浮盈，但战略价值（联研）的有效性需要重新确认。",
+        "action": "本月内约创始团队确认：阿里入局条款是否影响联研合作；评估持仓从「战略+财务」调整为「纯财务」的必要性。",
+        "falsifiable": "如果阿里条款无排他性，联研价值保持，无需调整持仓逻辑。"
+      }
+    },
+    {
+      "type": "regulatory",
+      "direction": "warning",
+      "content": "程序化交易新规Q1季报窗口约4月15日，变量层描述格式是唯一未解风险项",
+      "source": "证监会/沪深交易所 · 2024-08施行",
+      "source_tier": "官方",
+      "verified": true,
+      "detail": {
+        "structural": "行业头部（宽德/明汯）已采用等价替换描述方案，九坤2023版模板缺失变量层描述。本周是完成合规准备的最后窗口。",
+        "action": "本周内核实宽德/明汯最新备案模板；法务确认等价替换方案合规性；完成Q1报告准备。",
+        "falsifiable": "如果等价替换被监管接受，Q1季报后不出现行业性问询通知。"
+      }
+    }
+  ]
+}

@@ -1,0 +1,79 @@
+{
+  "meta": {
+    "period": "2026年第13周",
+    "date": "2026-03-28",
+    "update_cycle": "每周一更新"
+  },
+  "focus_items": [
+    {
+      "id": "01",
+      "title": "宽德渠道侵蚀是否已到临界点？",
+      "workline": "L1",
+      "hypothesis": "质量会说话，但渠道话术可能还停在中小票时代，需要主动更新。",
+      "upgrade_condition": "宽德2026年Q1有没有出现真正新策略；头部渠道商的九坤推介优先级有没有变化。",
+      "decision_window": "本月内 · 渠道卡位一旦形成惯性，6个月后才发现成本极高"
+    },
+    {
+      "id": "02",
+      "title": "幻方/DeepSeek对顶尖AI毕业生的磁吸是否在加速？",
+      "workline": "L4",
+      "hypothesis": "DeepSeek全球声量已经让幻方招聘更容易了，iQuestLab需要独立品牌来对抗这个趋势，但还没有系统性动作。",
+      "upgrade_condition": "幻方/DeepSeek 2026年Q1招聘方向和薪资出价；清北CMU量化+AI毕业生意向分布。",
+      "decision_window": "本月 · 毕业季前是关键品牌曝光期，错过即要等明年"
+    },
+    {
+      "id": "03",
+      "title": "京民终473号诉讼执行阶段有无新动态？",
+      "workline": "L6",
+      "hypothesis": "执行阶段可能有节点性事件，但法务目前没有对外通报。",
+      "upgrade_condition": "北京法院网执行通知；对方是否提出执行异议；内部技术保密措施是否满足判决要求。",
+      "decision_window": "持续跟踪，Q2可能有节点"
+    },
+    {
+      "id": "04",
+      "title": "原力灵机A+轮后，联研战略价值是否需要重新验证？",
+      "workline": "L2",
+      "hypothesis": "阿里独家领投改变了原力灵机的战略格局。联研如果是空条款，估值没有安全边际。",
+      "upgrade_condition": "阿里入局条款是否影响联研合作；九坤持仓从「战略+财务」调整为「纯财务」的必要性。",
+      "decision_window": "本月 · H1前需要确认联研条款有效性"
+    },
+    {
+      "id": "05",
+      "title": "Q1程序化交易季报准备情况",
+      "workline": "L6",
+      "hypothesis": "合规部应该在处理，但需要确认变量层描述格式是否符合最新要求，不要临近截止才发现问题。",
+      "upgrade_condition": "合规部Q1报告准备进度确认；变量层描述是否按新规更新（参考宽德/明汯等价替换方案）。",
+      "decision_window": "~2026-04-15截止，本周需要确认进度"
+    }
+  ],
+  "decision_windows": [
+    {
+      "item": "Q1程序化交易季报",
+      "deadline": "~2026-04-15",
+      "cost": "合规违规，影响备案",
+      "workline": "L6",
+      "urgency": "red"
+    },
+    {
+      "item": "原力灵机联研条款确认",
+      "deadline": "2026 H1内",
+      "cost": "战略价值变为纯财务，估值抬升2x",
+      "workline": "L2",
+      "urgency": "orange"
+    },
+    {
+      "item": "A500渠道话术更新确认",
+      "deadline": "本月",
+      "cost": "渠道推介效率持续下滑",
+      "workline": "L1",
+      "urgency": "orange"
+    },
+    {
+      "item": "iQuestLab品牌动作启动",
+      "deadline": "4月底前",
+      "cost": "错过人才窗口，等明年",
+      "workline": "L3",
+      "urgency": "yellow"
+    }
+  ]
+}

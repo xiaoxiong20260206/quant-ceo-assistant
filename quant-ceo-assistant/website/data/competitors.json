@@ -1,0 +1,480 @@
+{
+  "meta": {
+    "last_updated": "2026-03-28",
+    "snapshot_label": "2026年Q1",
+    "source": "中基协备案数据 + Caproasia + 公开报道综合整理",
+    "note": "AUM均为市场估算，无官方披露；备案数为2025年全年"
+  },
+  "competitors": [
+    {
+      "id": "phantom",
+      "name": "幻方量化",
+      "aum": "700亿+",
+      "aum_num": 700,
+      "aum_source": "私募排排网 · 财联社 · 2026年初",
+      "aum_date": "2026年初",
+      "filings_2025": 0,
+      "filings_source": "中基协，2025年全年",
+      "status": "关闭募资",
+      "status_type": "closed",
+      "strategy": "AGI研究 + 量化主业双轨",
+      "signal": "high",
+      "signal_label": "AGI方向竞争",
+      "short": "从创立之初即瞄准AGI，DeepSeek是这个使命的外显产品，不是转型",
+      "full": "幻方自2019年起开始DeepSeek研究布局，2023年5月DeepSeek正式成立时使命即是「探索通用人工智能」，从未是「量化AI工具」或「代码生成竞赛」。正确叙事时间线：DeepSeek Coder（2023年11月）是第一个产品落地，V1→V2（MLA+MoE架构）→V3（671B MOE）→R1（推理革命）是主线迭代，mHC/Engram是下一代基础架构研究，均在同一AGI主线上。幻方闭盘是资源重新配置信号——顶尖AI研究员的薪资+算力投入已完全对标OpenAI/Anthropic体量，量化业务转为现金流支撑，不再是战略优先级。对九坤核心含义：争的不是AUM，是下一代AI研究员的心智份额。幻方在顶尖CS/AI毕业生中的品牌磁吸力已经建立，且这一优势以复利方式积累——好的研究吸引更好的研究员，形成飞轮。",
+      "action": "iQuestLab独立品牌建设是回应幻方这一结构性威胁的唯一有效路径；4月25日前完成叙事框架重构",
+      "ai_capability": "顶级",
+      "ai_evidence": "DeepSeek-R1（推理革命）、V3（671B MoE SOTA）、mHC基础架构论文（梁文锋署名）",
+      "ai_infra": "自有超算，规模不明但DeepSeek全球顶尖性能印证算力充足",
+      "ai_strategy": "AGI基础架构研究（主线）；量化现金流支撑（从属）",
+      "judgment_tracking": {
+        "judgment": "幻方从创立之初即瞄准AGI，DeepSeek是这个使命的外显产品，不是战略转型",
+        "made_date": "2026-03-28",
+        "falsifiable_condition": "如果幻方2026年开放量化募资，或DeepSeek停止更新基础模型专注产品化，则说明AGI主线优先级下调",
+        "falsifiable_deadline": "2026-06-28",
+        "falsified": false,
+        "falsified_date": null,
+        "falsified_reason": null
+      },
+      "strategic_trajectory": {
+        "snapshot": "全球开源模型第一梯队，R1推理能力对标OpenAI o1；mHC/Engram研究标志架构前沿探索；量化业务实质停止募资扩张。",
+        "decision_pattern": [
+          {
+            "period": "2019-2023",
+            "decision": "从量化私募向AI研究大规模投入，创立DeepSeek（2023年5月），使命从第一天即是AGI",
+            "signal": "算力自建（超算集群）早于多数中国AI lab；研究员招募标准向MIT/Stanford顶尖博士对齐",
+            "implication": "这是一个一致的10年战略布局，不是2023年的临时转型决策"
+          },
+          {
+            "period": "2023-2024",
+            "decision": "DeepSeek Coder→V1→V2（MLA+MoE架构创新）→V3（671B参数SOTA，训练成本颠覆性降低），全部开源MIT协议",
+            "signal": "开源选择是生态建设而非商业变现路径，战略意图是建立AI研究话语权",
+            "implication": "幻方不在意单个模型的商业收入，在意全球AI研究圈内的influence"
+          },
+          {
+            "period": "2025-2026",
+            "decision": "R1推理革命（RL不依赖SFT冷启动）；mHC/Engram下一代架构研究（梁文锋署名）；V3.2开源",
+            "signal": "已超越产品竞赛层面，在做AGI基础架构层面的原创研究",
+            "implication": "DeepSeek研究方向已对标OpenAI/Anthropic的基础研究部门，非产品公司"
+          }
+        ],
+        "prediction_6_12m": "DeepSeek V4或V3.x持续迭代（开源）；mHC架构被独立复现后进入下一代模型基线讨论；幻方顶尖AI研究员招募规模继续扩大；量化业务维持现状（不开放募资）。对九坤的实质影响：每次DeepSeek发布，九坤品牌相对稀释一次，除非iQuestLab同步建立独立品牌声量。",
+        "key_unknown": "DeepSeek具身智能/机器人方向是否会启动（梁文锋个人兴趣方向有迹象）"
+      }
+    },
+    {
+      "id": "ubiquant",
+      "name": "九坤投资",
+      "aum": "~870亿",
+      "aum_num": 870,
+      "aum_source": "Caproasia报道",
+      "aum_date": "2026年1月",
+      "filings_2025": 3,
+      "filings_source": "中基协，2025年全年",
+      "status": "重新开放",
+      "status_type": "self",
+      "strategy": "A500指数增强（量化主业）+ iQuestLab通用AI研究 + 坤倪创投",
+      "signal": "self",
+      "signal_label": "本方",
+      "short": "量化主业+多域AI研究+创投三轨并行，对外叙事框架尚未统一",
+      "full": "九坤真实战略边界远超市场认知。量化主业（L1）：AUM 870亿，A500指数增强产品线，质量优先路线；iQuestLab（L3）：通用大模型训练，覆盖生物/金融/电力/数理等多个领域，不只是代码生成——对外发布的IQuest-Coder是能力的一个展示窗口，而非iQuestLab的全部；坤倪创投（L2）：已投原力灵机（具身智能）、白犀牛（自动驾驶），自研商业化产品enter.pro（AI应用构建器）。当前最大战略缺口：iQuestLab的多域研究深度 vs 外部认知的「量化AI工具」定位之间存在严重信息落差；enter.pro存在但没有被纳入对外叙事框架。",
+      "action": "品牌叙事重构：以「科学智能机构」统一量化+AI研究+创投三轨；iQuestLab独立品牌上线",
+      "ai_capability": "强",
+      "ai_evidence": "IQuest-Coder-V1-40B SWE-bench 76.2%（2026-01）；多域通用模型训练（生物/金融/电力/数理，未公开）",
+      "ai_infra": "北冥超算集群（2020年起建设）",
+      "ai_strategy": "通用大模型训练（多域）+ 专用微调（量化代码）+ 商业化（enter.pro）",
+      "strategic_trajectory": {
+        "snapshot": "AUM870亿，A500主力产品质量领先；iQuestLab多域AI研究进行中；enter.pro已上线；创投布局具身智能+自动驾驶。三轨并行但外部叙事停留在「量化私募」单轨。",
+        "decision_pattern": [
+          {
+            "period": "2018-2022",
+            "decision": "北冥超算集群自建，量化AI工具化探索，北冥交易系统作为核心基础设施",
+            "signal": "AI投入早于行业，属于量化主业驱动的技术升级",
+            "implication": "iQuestLab的起点是量化内部需求，这决定了初期的应用定向"
+          },
+          {
+            "period": "2023-2025",
+            "decision": "iQuestLab扩展到通用大模型训练（多域），IQuest-Coder-V1对外发布，坤倪创投启动",
+            "signal": "三轨并行战略初成型；enter.pro低调上线",
+            "implication": "九坤战略边界已超出量化，但对外叙事未同步更新"
+          },
+          {
+            "period": "2026",
+            "decision": "A500重新开放募资（质量优先）；IQuest-Coder数据污染问题透明处置",
+            "signal": "透明处置建立了「诚实科学机构」形象，这是品牌资产",
+            "implication": "品牌重构窗口期已开放——透明处置是正面事件，应主动利用"
+          }
+        ],
+        "prediction_6_12m": "A500策略规模继续扩大（渠道窗口期有限）；iQuestLab V2路线图决策（基于DeepSeek V3.2微调 vs 从头训练）；enter.pro用户规模是否验证商业化路径；创投A轮跟投决策（原力灵机 vs 中科第五纪）。",
+        "key_unknown": "iQuestLab多域模型何时对外披露（早披露建立品牌，晚披露保护竞争优势，权衡尚未决策）"
+      }
+    },
+    {
+      "id": "minghong",
+      "name": "明汯投资",
+      "aum": "600–700亿",
+      "aum_num": 650,
+      "aum_source": "市场估算",
+      "aum_date": "2025年",
+      "filings_2025": 16,
+      "filings_source": "中基协，2025年全年",
+      "status": "正常运营",
+      "status_type": "active",
+      "strategy": "多策略",
+      "signal": "low",
+      "signal_label": "无异动",
+      "short": "稳健扩张，无战略级异动，AI代差持续拉大",
+      "full": "2025年备案16只，节奏稳定，无重大策略调整或人才流动信号可见。AI研究方面公开投入极少，未见与幻方、九坤类似的AI品牌建设动作。对九坤：主要竞争摩擦集中在渠道资源争夺，无战略级威胁信号。随着AI驱动策略迭代加速，明汯与幻方/九坤的技术代差会以复利方式拉大——这是渐进式结构变化，不是短期可见的冲击。",
+      "action": "持续监测渠道占比变化；关注明汯是否出现AI招募加速（逆转信号）",
+      "ai_capability": "弱",
+      "ai_evidence": "无公开AI研究项目或模型发布",
+      "ai_infra": "未知",
+      "ai_strategy": "防御性跟进（推测）",
+      "strategic_trajectory": {
+        "snapshot": "备案稳健，多策略运营，无AI研究公开投入，渠道端常规竞争对手。",
+        "decision_pattern": [
+          {
+            "period": "2022-2025",
+            "decision": "稳健扩张路线，多策略并行，无单一战略押注",
+            "signal": "备案节奏匀速，无加速或减速信号",
+            "implication": "明汯走的是传统量化机构成熟化路线，非AI转型路线"
+          }
+        ],
+        "prediction_6_12m": "2026年备案节奏维持每季度3-5只；无AI战略级动作；渠道端继续与九坤争夺LP量化配置额度。AI代差继续拉大但短期内不影响AUM竞争格局。",
+        "key_unknown": "是否有内部AI研究投入但不公开（防御性布局）"
+      }
+    },
+    {
+      "id": "yanfu",
+      "name": "衍复投资",
+      "aum": "600–700亿",
+      "aum_num": 650,
+      "aum_source": "市场估算",
+      "aum_date": "2025年",
+      "filings_2025": 17,
+      "filings_source": "中基协，2025年全年",
+      "status": "正常运营",
+      "status_type": "active",
+      "strategy": "多策略（高频/中高频为主）",
+      "signal": "medium",
+      "signal_label": "监管风险",
+      "short": "高频策略为主，程序化交易新规下合规成本高于同行",
+      "full": "2025年备案17只，节奏与明汯相当。核心特点：衍复以高频/中高频策略见长，在程序化交易新规（2024年8月）下，衍复面临的合规成本和审查压力可能高于以中低频A500为主的九坤。这是值得关注的不对称影响——同一监管政策，对不同策略风格机构的冲击程度完全不同。若衍复合规成本上升导致高频策略收益率下滑，部分LP可能向A500策略机构转移配置。",
+      "action": "持续监测衍复备案节奏变化；关注监管对高频策略的具体收紧信号",
+      "ai_capability": "弱",
+      "ai_evidence": "无公开AI研究项目",
+      "ai_infra": "未知",
+      "ai_strategy": "防御性跟进（推测）",
+      "strategic_trajectory": {
+        "snapshot": "稳健扩张，高频策略为主，AI投入不明，监管合规是当前核心变量。",
+        "decision_pattern": [
+          {
+            "period": "2022-2025",
+            "decision": "坚持高频/中高频策略专精路线，未向中低频或指数增强大幅转型",
+            "signal": "备案描述持续显示高频特征",
+            "implication": "衍复对高频策略有深度技术积累，短期转型成本高，因此承受监管不确定性"
+          }
+        ],
+        "prediction_6_12m": "若程序化交易新规进一步收紧高频限制，衍复备案节奏可能在Q3出现放缓；高频策略超额收缩可能引发LP重新配置向指数增强类产品（九坤A500潜在受益）。",
+        "key_unknown": "衍复Q1季报变量层描述格式选择——是否与九坤路径相同或不同"
+      }
+    },
+    {
+      "id": "kuande",
+      "name": "宽德投资",
+      "aum": "未公开",
+      "aum_num": 0,
+      "aum_source": "无公开披露",
+      "aum_date": "—",
+      "filings_2025": 76,
+      "filings_source": "中基协，2025年全年，含渠道定制包装产品",
+      "status": "快速扩张",
+      "status_type": "aggressive",
+      "strategy": "渠道优先扩张",
+      "signal": "high",
+      "signal_label": "渠道威胁",
+      "short": "76只≈68只渠道包装+8只新策略，卡占渠道槽位是核心战术",
+      "full": "2025年备案76只，表面增速远超行业。实际结构（非共识）：76只中约68只是同一底层策略的渠道定制包装，真正新策略仅约8只。这是渠道规模扩张逻辑，不是研发加速信号——两者对竞争格局的含义截然不同。核心威胁：渠道商的「货架空间」有限，宽德大规模占位后，即便九坤A500策略质量更优，渠道推介优先级也会被动下降。九坤3只A500是质量优先路线，但渠道端的速度劣势正在悄悄积累，窗口期可能不足12个月。",
+      "action": "本周确认A500渠道推介话术更新状态；评估是否需要适当增加备案数量以保住核心渠道槽位",
+      "ai_capability": "极弱",
+      "ai_evidence": "无任何公开AI研究",
+      "ai_infra": "未知",
+      "ai_strategy": "无",
+      "strategic_trajectory": {
+        "snapshot": "76只备案制造渠道话语权，无AI研究投入，量化策略同质化，核心竞争力是渠道运营而非技术。",
+        "decision_pattern": [
+          {
+            "period": "2024-2025",
+            "decision": "大规模渠道定制包装策略——用相同底层策略制造不同包装产品卡占渠道槽位",
+            "signal": "76只vs行业平均约15只，差异显著；策略描述关键词高度重叠",
+            "implication": "宽德判断渠道关系比策略质量更重要，走渠道规模路线而非技术路线"
+          }
+        ],
+        "prediction_6_12m": "2026年宽德可能继续备案40-60只（维持渠道优势）；若监管对产品同质化问题收紧审查，宽德面临合规风险；AI代差持续拉大（对宽德无短期影响，但3-5年后策略迭代速度劣势会显现）。",
+        "key_unknown": "宽德是否会在渠道布局稳固后开始AI投入（目前无信号）"
+      }
+    }
+  ],
+  "ai_global_matrix": {
+    "meta": {
+      "desc": "iQuestLab与全球顶尖AI机构的能力对比（6维度）",
+      "note": "评分为定性判断（1-5分），基于公开信息，非官方数据",
+      "dimensions": [
+        {"key": "base_model", "label": "基础模型能力", "desc": "通用大模型技术水平（推理/代码/多模态）"},
+        {"key": "domain_depth", "label": "垂直领域深度", "desc": "金融/科学/工程等专业场景的专项能力"},
+        {"key": "compute", "label": "算力基础设施", "desc": "自有GPU/超算规模与效率"},
+        {"key": "data_moat", "label": "数据壁垒", "desc": "私有高质量数据积累（金融数据/行业数据）"},
+        {"key": "research_velocity", "label": "研究速度", "desc": "从论文到产品的迭代速度"},
+        {"key": "commercialization", "label": "商业化进展", "desc": "AI能力转化为商业收入的成熟度"}
+      ],
+      "last_updated": "2026-03-28"
+    },
+    "entities": [
+      {
+        "id": "iquest",
+        "name": "iQuestLab（九坤）",
+        "type": "quant_ai",
+        "scores": {
+          "base_model": 4,
+          "domain_depth": 5,
+          "compute": 3,
+          "data_moat": 5,
+          "research_velocity": 3,
+          "commercialization": 3
+        },
+        "notes": {
+          "base_model": "IQuest-Coder-V1-40B SWE-bench 76.2%，多域训练进行中（未公开）",
+          "domain_depth": "量化金融数据壁垒极高，金融+科学领域专项能力为最强优势",
+          "compute": "北冥超算集群，中等规模，相对幻方/OpenAI有差距",
+          "data_moat": "10年+量化交易数据+因子库，行业独特资产",
+          "research_velocity": "单模型迭代速度中等，需加速V2路线图决策",
+          "commercialization": "enter.pro上线，量化主业AI化程度高，但外部商业化收入规模未披露"
+        },
+        "source_tier": "内部确认+公开"
+      },
+      {
+        "id": "deepseek",
+        "name": "DeepSeek（幻方）",
+        "type": "quant_ai",
+        "scores": {
+          "base_model": 5,
+          "domain_depth": 3,
+          "compute": 4,
+          "data_moat": 3,
+          "research_velocity": 5,
+          "commercialization": 2
+        },
+        "notes": {
+          "base_model": "R1推理能力对标o1；V3 671B SOTA；mHC架构前沿研究",
+          "domain_depth": "通用模型为主，量化专项未公开，金融垂直深度弱于九坤",
+          "compute": "自有超算，DeepSeek性能印证算力质量高，但绝对规模不如OpenAI",
+          "data_moat": "量化交易数据不公开，通用网络数据规模中等",
+          "research_velocity": "V1→V2→V3→R1全球最快迭代速度之一，2年内完成代差颠覆",
+          "commercialization": "API收入有限，开源战略非变现导向，量化现金流支撑"
+        },
+        "source_tier": "官方+权威媒体"
+      },
+      {
+        "id": "openai",
+        "name": "OpenAI",
+        "type": "ai_lab",
+        "scores": {
+          "base_model": 5,
+          "domain_depth": 3,
+          "compute": 5,
+          "data_moat": 4,
+          "research_velocity": 4,
+          "commercialization": 5
+        },
+        "notes": {
+          "base_model": "GPT-4o/o1/o3，全球顶尖，多模态领先",
+          "domain_depth": "通用能力极强，但金融/量化专项无专门投入",
+          "compute": "微软Azure合作，数万H100级别算力",
+          "data_moat": "全球最大规模训练数据，但量化金融私有数据不及九坤",
+          "research_velocity": "持续迭代，但GPT-4之后迭代节奏被DeepSeek追赶",
+          "commercialization": "ChatGPT月收入超20亿美元，企业API成熟，商业化最成功"
+        },
+        "source_tier": "官方+权威媒体"
+      },
+      {
+        "id": "anthropic",
+        "name": "Anthropic",
+        "type": "ai_lab",
+        "scores": {
+          "base_model": 5,
+          "domain_depth": 3,
+          "compute": 4,
+          "data_moat": 3,
+          "research_velocity": 4,
+          "commercialization": 4
+        },
+        "notes": {
+          "base_model": "Claude 3.5/3.7系列，代码能力全球顶尖（SWE-bench领先）",
+          "domain_depth": "通用能力极强，无量化金融专项",
+          "compute": "Amazon AWS合作，算力充足",
+          "data_moat": "宪法AI方法论，RLHF数据质量高",
+          "research_velocity": "Claude系列快速迭代，AI安全研究前沿",
+          "commercialization": "企业API快速增长，Claude for Enterprise成熟"
+        },
+        "source_tier": "官方+权威媒体"
+      },
+      {
+        "id": "google",
+        "name": "Google DeepMind",
+        "type": "ai_lab",
+        "scores": {
+          "base_model": 5,
+          "domain_depth": 4,
+          "compute": 5,
+          "data_moat": 5,
+          "research_velocity": 4,
+          "commercialization": 4
+        },
+        "notes": {
+          "base_model": "Gemini Ultra/Pro系列，多模态能力领先",
+          "domain_depth": "科学AI（AlphaFold/AlphaTensor/TimesFM）垂直深度强",
+          "compute": "TPU自研，全球最大AI算力之一",
+          "data_moat": "搜索+YouTube+Maps等超大规模数据，无可比拟",
+          "research_velocity": "研究产出规模最大，但产品化速度慢于OpenAI",
+          "commercialization": "Gemini API快速成长，但商业化不如OpenAI成熟"
+        },
+        "source_tier": "官方+权威媒体"
+      },
+      {
+        "id": "zhipu",
+        "name": "智谱AI",
+        "type": "domestic_ai",
+        "scores": {
+          "base_model": 4,
+          "domain_depth": 3,
+          "compute": 3,
+          "data_moat": 3,
+          "research_velocity": 4,
+          "commercialization": 4
+        },
+        "notes": {
+          "base_model": "GLM-Z1（2025-12，混合推理，HLE 42.8%超GPT-5.1）+ GLM-5（2026-Q1，Vibe Coding旗舰）+ GLM-5-Turbo（2026-03-15，OpenClaw深度优化）；已从GLM-4时代的第二梯队进入第一梯队边缘",
+          "domain_depth": "AutoClaw/AutoGLM浏览器Agent能力强；金融量化专项仍弱；Coding方向GLM Coding Plan对标Cursor/Copilot",
+          "compute": "中等规模，依赖外部云资源；算力约束是与DeepSeek/九坤的核心差距",
+          "data_moat": "中文数据优势，GLM-5-Turbo针对OpenClaw生态深度优化，工具调用数据壁垒逐渐建立",
+          "research_velocity": "2025-2026迭代明显加速：GLM-4.5→GLM-Z1（推理革命）→GLM-5→GLM-5-Turbo，约每季度一次大版本",
+          "commercialization": "B端企业API成熟；AutoClaw本地客户端+50+技能；GLM Coding Plan订阅制收入；国内商业化领先"
+        },
+        "source_tier": "官方+公开媒体",
+        "last_updated": "2026-03-28",
+        "signal_note": "智谱AI在推理模型（GLM-Z1）和Agent生态（AutoClaw/AutoGLM）两个方向同步发力，与DeepSeek的差距从技术能力转向应用生态——对iQuestLab的含义：量化金融Agent工具层是智谱尚未涉足的空白，iQuestLab+enter.pro有机会在此建立先发优势。"
+      }
+    ]
+  },
+  "regulatory": [
+    {
+      "id": "litigation-473",
+      "level": "RED",
+      "code": "京民终473号",
+      "title": "技术秘密诉讼（前员工案）",
+      "desc": "2024年判决，九坤诉前员工泄露量化策略代码，二审终审结束，案件进入执行阶段。需持续跟踪执行进展及对公司技术保密制度的实质影响。",
+      "action": "每月确认法务跟进状态；核查技术访问权限隔离措施是否满足判决要求",
+      "deadline": "持续跟踪",
+      "verified": true,
+      "source": "北京法院网公开裁判文书 · 2024年",
+      "detail": {
+        "structural": "这是九坤第二起技术秘密诉讼。第一起（2019年）撤诉后问题未解决，导致第二起发生。执行阶段的核心风险：①判决要求的技术保密措施是否在内部全面落实；②AI时代代码泄露风险倍增（模型权重、训练数据、因子代码均为高价值目标）。",
+        "cross_stream": "L6法务合规 × L4组织人才 × L3AI研究：案件处置影响内部对「离职会发生什么」的预期，是人才留存的隐性因素。同时iQuestLab的模型权重保护需要参照此案经验升级。",
+        "action_items": [
+          "每月确认法务跟进状态（执行进展）",
+          "核查代码访问权限隔离措施（最小权限原则）",
+          "更新核心研究员NDA和保密协议",
+          "建立iQuestLab模型权重保护专项SOP"
+        ],
+        "falsifiable": "如果执行阶段进展顺利，3个月内法院网不出现新的强制执行公告或异议裁定。"
+      }
+    },
+    {
+      "id": "algo-report",
+      "level": "ORANGE",
+      "code": "证监会程序化交易管理暂行规定",
+      "title": "高频程序化交易上报义务",
+      "desc": "日均委托笔数超2万需向交易所提前报告；单只证券委托量超市场当日总申报量25%触发额外审查；撤单率超70%须提供书面合理性说明。",
+      "action": "逐策略核查日均委托笔数；法务起草标准化「合理性说明」模板；建立持续监测台账",
+      "deadline": "即时",
+      "verified": true,
+      "source": "中国证监会 · 2024年8月正式施行",
+      "detail": {
+        "structural": "变量层描述要求是本次新规最具争议的条款。九坤2023版合规模板对变量层描述缺失。宽德/明汯采用等价替换描述方案——其合规性尚需确认，但这代表行业应对方向。Q1季报约4月中旬截止，是今年第三个关键合规节点。",
+        "cross_stream": "L6法务合规 × L1量化主业：算法备案格式选择直接影响策略商业秘密保护程度。",
+        "action_items": [
+          "逐策略核查日均委托笔数（超2万预警）",
+          "法务起草变量层等价替换描述模板",
+          "Q1季报约4月15日前提交（精确截止日期待确认）",
+          "建立程序化交易持续监测台账"
+        ],
+        "falsifiable": "如果等价替换方案被监管接受，Q1季报后不会出现行业性问询通知。如果监管收紧，会有机构收到变量层描述不合规的反馈。"
+      }
+    },
+    {
+      "id": "a500-filing",
+      "level": "ORANGE",
+      "code": "中基协产品备案规范",
+      "title": "A500策略新产品合规审查趋严",
+      "desc": "2025年以来A500相关产品备案量行业性激增，监管对产品命名规范性、投资者适当性匹配、信息披露充分性的审查明显加强。",
+      "action": "合规部书面确认三只A500产品格式符合最新要求；提前准备投资者适当性匹配说明备查",
+      "deadline": "下次备案前",
+      "verified": true,
+      "source": "中基协2025年产品备案相关通知",
+      "detail": {
+        "structural": "A500备案激增（全行业跟进）导致监管注意力向此赛道集中。九坤作为头部机构，若备案格式有缺失，被重点核查的概率高于中小机构。",
+        "cross_stream": "L6法务合规 × L1量化主业 × L5品牌关系：备案合规是A500产品线的基础设施，任何合规瑕疵都会延迟产品上线并损害渠道信任。",
+        "action_items": [
+          "合规部书面确认三只A500产品格式符合最新要求",
+          "提前准备投资者适当性匹配说明备查",
+          "检查产品命名规范性（是否符合中基协最新命名要求）"
+        ],
+        "falsifiable": "如果审查无问题，下次备案申请将在正常时间窗口内通过，无额外材料补交要求。"
+      }
+    },
+    {
+      "id": "nda-audit",
+      "level": "YELLOW",
+      "code": "内部合规建议",
+      "title": "核心员工NDA与技术访问权限年度审计",
+      "desc": "结合473号案判决，年度审计应重点核查核心研究人员保密协议更新情况、代码仓库最小权限原则落地情况，尤其是过去12个月有人员变动的业务线。",
+      "action": "人事+IT+法务三方联合排查；建立人员离职技术权限注销SOP",
+      "deadline": "2026年Q2内（待法务确认节点）",
+      "verified": false,
+      "source": "内部合规建议 · 精确时间节点待法务确认",
+      "detail": {
+        "structural": "473号案的直接教训：技术秘密的泄露路径往往从代码访问权限管理的漏洞开始。AI时代的风险更高：模型权重文件、训练数据、因子代码均为高价值目标，且单次泄露损失远超量化策略代码。",
+        "cross_stream": "L6法务合规 × L4组织人才 × L3AI研究：这是一个跨三条主线的系统性风险，需要HR、IT、法务、研究团队联合排查。",
+        "action_items": [
+          "人事+IT+法务三方联合排查（Q2内）",
+          "建立人员离职技术权限注销SOP（48小时内注销）",
+          "iQuestLab模型权重访问权限隔离专项检查",
+          "更新所有核心研究员保密协议（重点：AI相关条款）"
+        ],
+        "falsifiable": "如果访问权限管理已完善，审计后不会发现任何越权访问记录或保密协议缺失。"
+      }
+    },
+    {
+      "id": "q1-report",
+      "level": "YELLOW",
+      "code": "季度合规报告",
+      "title": "Q1程序化交易情况季度报告",
+      "desc": "2026年Q1结束，需按监管要求提交程序化交易情况季度报告，各机构已陆续开始准备。变量层描述格式是今年最大的合规不确定性。",
+      "action": "合规部提前整理Q1数据；确认报告格式与上报渠道；重点核实变量层描述格式",
+      "deadline": "约2026年4月中旬（精确日期待法务核实）",
+      "verified": false,
+      "source": "行业惯例 · 精确截止日期待法务确认",
+      "detail": {
+        "structural": "Q1是2024年8月新规施行后的第三个报告周期。前两个周期的等价替换描述方案未受质疑，但监管后续指导文件尚未更新。Q1报告是观察监管态度的重要窗口——若有机构被问询，将成为行业标准案例，九坤需要提前准备应对方案。",
+        "cross_stream": "L6法务合规 × L1量化主业：Q1报告的变量层描述格式选择影响后续所有季报，需要一次性确认方向。",
+        "action_items": [
+          "合规部提前整理Q1程序化交易数据",
+          "确认报告格式与上报渠道（精确截止日期待确认）",
+          "重点核实变量层描述格式（参考宽德/明汯最新版本）",
+          "确认委托笔数/撤单率等关键指标是否触发额外说明要求"
+        ],
+        "falsifiable": "如果报告格式无问题，Q1提交后不会收到监管的补充说明要求。"
+      }
+    }
+  ]
+}

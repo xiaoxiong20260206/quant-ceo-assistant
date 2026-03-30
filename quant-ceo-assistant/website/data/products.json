@@ -1,0 +1,93 @@
+{
+  "meta": {
+    "last_updated": "2026-03-28",
+    "scope": "九坤系商业化产品追踪（非量化基金产品）",
+    "note": "追踪iQuestLab/坤倪系旗下AI能力商业化落地产品，补充量化主业叙事"
+  },
+  "products": [
+    {
+      "id": "enter",
+      "name": "enter.pro",
+      "tagline": "Chat to build websites & apps",
+      "category": "AI应用构建器",
+      "subcategory": "No-code / Low-code AI开发工具",
+      "relation": "九坤系子公司自研",
+      "entity": "九坤创投（推测）",
+      "status": "已上线",
+      "url": "https://enter.pro",
+      "verified": true,
+      "source_tier": "内部确认",
+      "launch_date": "2026-Q1（估算）",
+      "description": "用户通过自然语言对话即可构建完整的网站和应用程序。定位对标Lovable、Bolt.new、v0.dev等AI应用构建器赛道头部产品。",
+      "tech_angle": {
+        "hypothesis": "推测底层代码生成能力基于IQuest-Coder，但具体技术架构未公开披露",
+        "verified": false,
+        "note": "IQuest-Coder SWE-bench能力（76.2%）若作为enter.pro底层引擎，在代码质量上可能优于通用模型驱动的竞品"
+      },
+      "market_position": {
+        "competitors": [
+          {
+            "name": "Lovable",
+            "status": "市场领先",
+            "signal": "月收入已超1000万美元（2026-Q1）",
+            "differentiator": "用户量最大，品牌认知最强"
+          },
+          {
+            "name": "Bolt.new",
+            "status": "快速增长",
+            "signal": "StackBlitz旗下，增长迅猛",
+            "differentiator": "开发者社区影响力强"
+          },
+          {
+            "name": "v0.dev",
+            "status": "垂直领先",
+            "signal": "Vercel旗下，React/Next.js生态",
+            "differentiator": "前端UI生成专精"
+          },
+          {
+            "name": "Cursor",
+            "status": "代码编辑器赛道",
+            "signal": "ARR超1亿美元",
+            "differentiator": "IDE集成，开发者粘性强"
+          }
+        ],
+        "differentiation_hypothesis": "enter.pro若主打通用市场，面临品牌和用户量双重劣势；若主打量化/金融工程场景（利用九坤内部量化工程师验证），有数据壁垒支撑的差异化路径",
+        "current_positioning": "通用AI应用构建器（当前），专用场景化定位尚未明确"
+      },
+      "strategic_context": {
+        "iquest_connection": "enter.pro是iQuestLab代码生成能力首个对外商业化验证场景——成功则证明量化AI能力可外溢到更大市场",
+        "brand_gap": "当前enter.pro与九坤/iQuestLab品牌未显式关联，错失了将产品成功转化为iQuestLab技术能力证明的机会",
+        "decision_needed": "enter.pro是否被纳入九坤AI对外叙事框架（量化AI能力外溢证明）？品牌关联策略待决策"
+      },
+      "info_gaps": [
+        "注册用户数量/日活（未披露）",
+        "具体底层技术架构（是否使用IQuest-Coder？）",
+        "商业化路径：免费试用 vs 订阅 vs 企业版？",
+        "目标市场：通用用户 vs 量化/金融工程师垂直用户？",
+        "团队规模和独立性"
+      ]
+    }
+  ],
+  "pipeline": [
+    {
+      "id": "iquest-api",
+      "name": "IQuest-Coder API（假设）",
+      "category": "AI API服务",
+      "status": "假设/待确认",
+      "verified": false,
+      "source_tier": "推断",
+      "note": "如果iQuestLab有计划开放API（类似DeepSeek API），将是对外商业化的另一路径。当前无公开信号。",
+      "strategic_value": "高（API开放可建立开发者生态，类似DeepSeek开源策略对人才招募的正向效应）"
+    },
+    {
+      "id": "quant-copilot",
+      "name": "量化研究Copilot（假设）",
+      "category": "量化工具",
+      "status": "假设/待确认",
+      "verified": false,
+      "source_tier": "推断",
+      "note": "iQuestLab代码生成能力+量化因子数据集的结合，若打包为内部/外部量化研究工具，是Alpha-GPT类框架的九坤版本。当前无公开信号。",
+      "strategic_value": "极高（直接增强量化主业效率；若对外销售则是另类数据/工具赛道的商业机会）"
+    }
+  ]
+}

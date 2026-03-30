@@ -1,0 +1,346 @@
+/* ===== COMPONENTS: Tags, Badges, Chips, Status, etc. ===== */
+
+/* ===== Priority Badges ===== */
+.prio {
+  display: inline-flex;
+  align-items: center;
+  font-size: 10px;
+  font-weight: 800;
+  font-family: var(--font-mono);
+  padding: 2px 6px;
+  border-radius: var(--r1);
+  flex-shrink: 0;
+  letter-spacing: 0.3px;
+}
+.prio-p0 { background: var(--red-bg);    color: var(--red);    border: 1px solid var(--red-border); }
+.prio-p1 { background: var(--orange-bg); color: var(--orange); border: 1px solid rgba(245,158,11,0.3); }
+.prio-p2 { background: var(--yellow-bg); color: var(--yellow); border: 1px solid rgba(234,179,8,0.3); }
+.prio-p3 { background: var(--bg3);       color: var(--fg4);    border: 1px solid var(--border2); }
+
+/* ===== Workline Tags ===== */
+.wl-tag {
+  display: inline-flex;
+  align-items: center;
+  font-size: 9px;
+  font-weight: 700;
+  font-family: var(--font-mono);
+  padding: 1px 5px;
+  border-radius: var(--r1);
+  flex-shrink: 0;
+}
+.wl-tag[data-wl="L1"] { background: rgba(34,197,94,0.12);  color: var(--wl-L1); border: 1px solid rgba(34,197,94,0.25); }
+.wl-tag[data-wl="L2"] { background: rgba(59,130,246,0.12);  color: var(--wl-L2); border: 1px solid rgba(59,130,246,0.25); }
+.wl-tag[data-wl="L3"] { background: rgba(167,139,250,0.12); color: var(--wl-L3); border: 1px solid rgba(167,139,250,0.25); }
+.wl-tag[data-wl="L4"] { background: rgba(245,158,11,0.12);  color: var(--wl-L4); border: 1px solid rgba(245,158,11,0.25); }
+.wl-tag[data-wl="L5"] { background: rgba(236,72,153,0.12);  color: var(--wl-L5); border: 1px solid rgba(236,72,153,0.25); }
+.wl-tag[data-wl="L6"] { background: rgba(239,68,68,0.12);   color: var(--wl-L6); border: 1px solid rgba(239,68,68,0.25); }
+
+/* ===== Status Chips ===== */
+.status-chip {
+  display: inline-flex;
+  align-items: center;
+  gap: 4px;
+  font-size: 10px;
+  font-weight: 600;
+  padding: 2px 7px;
+  border-radius: 12px;
+  flex-shrink: 0;
+}
+.status-chip::before { content: ''; width: 5px; height: 5px; border-radius: 50%; background: currentColor; }
+.status-open    { background: rgba(34,197,94,0.12); color: var(--accent); border: 1px solid rgba(34,197,94,0.2); }
+.status-closed  { background: rgba(100,116,139,0.12); color: var(--fg4); border: 1px solid rgba(100,116,139,0.2); }
+.status-watch   { background: var(--orange-bg); color: var(--orange); border: 1px solid rgba(245,158,11,0.2); }
+.status-red     { background: var(--red-bg);    color: var(--red);    border: 1px solid var(--red-border); }
+.status-self    { background: rgba(34,197,94,0.15); color: var(--accent); border: 1px solid rgba(34,197,94,0.3); font-weight: 700; }
+
+/* ===== Confidence Badge ===== */
+.conf-badge {
+  font-size: 9px;
+  font-family: var(--font-mono);
+  padding: 1px 5px;
+  border-radius: var(--r1);
+  flex-shrink: 0;
+}
+.conf-high   { background: rgba(34,197,94,0.10); color: var(--accent); border: 1px solid rgba(34,197,94,0.2); }
+.conf-medium { background: var(--orange-bg); color: var(--orange); border: 1px solid rgba(245,158,11,0.2); }
+.conf-low    { background: var(--red-bg); color: var(--red); border: 1px solid var(--red-border); }
+
+/* ===== Source Tier Badge ===== */
+.src-tier {
+  font-size: 9px;
+  font-family: var(--font-mono);
+  padding: 1px 5px;
+  border-radius: var(--r1);
+}
+.src-official  { background: rgba(59,130,246,0.10); color: var(--blue); border: 1px solid rgba(59,130,246,0.2); }
+.src-media     { background: rgba(167,139,250,0.10); color: var(--purple); border: 1px solid rgba(167,139,250,0.2); }
+.src-internal  { background: var(--orange-bg); color: var(--orange); border: 1px solid rgba(245,158,11,0.2); }
+.src-infer     { background: var(--red-bg); color: var(--red); border: 1px solid var(--red-border); }
+
+/* ===== Signal Level ===== */
+.signal-dot {
+  width: 8px; height: 8px; border-radius: 50%;
+  display: inline-block; flex-shrink: 0;
+}
+.signal-high   { background: var(--red); box-shadow: 0 0 6px var(--red); }
+.signal-medium { background: var(--orange); box-shadow: 0 0 6px var(--orange); }
+.signal-low    { background: var(--fg4); }
+.signal-self   { background: var(--accent); box-shadow: 0 0 6px var(--accent); }
+
+/* ===== Alert Level Chips ===== */
+.reg-level {
+  font-size: 10px;
+  font-weight: 800;
+  font-family: var(--font-mono);
+  padding: 2px 7px;
+  border-radius: var(--r1);
+  letter-spacing: 0.3px;
+  flex-shrink: 0;
+}
+.reg-red    { background: var(--red-bg);    color: var(--red);    border: 1px solid var(--red-border); }
+.reg-orange { background: var(--orange-bg); color: var(--orange); border: 1px solid rgba(245,158,11,0.3); }
+.reg-yellow { background: var(--yellow-bg); color: var(--yellow); border: 1px solid rgba(234,179,8,0.3); }
+.reg-green  { background: var(--accent-bg); color: var(--accent); border: 1px solid var(--accent-border); }
+
+/* ===== TRL Badge ===== */
+.trl-badge {
+  font-size: 9px;
+  font-family: var(--font-mono);
+  font-weight: 700;
+  padding: 2px 5px;
+  border-radius: var(--r1);
+  background: var(--bg3);
+  color: var(--fg3);
+  border: 1px solid var(--border2);
+}
+
+/* ===== Score Bar ===== */
+.score-bar-row {
+  display: flex;
+  align-items: center;
+  gap: var(--sp2);
+}
+.score-bar-label {
+  font-size: 10px;
+  color: var(--fg4);
+  min-width: 100px;
+}
+.score-bar-dots { display: flex; gap: 2px; }
+.score-bar-num {
+  font-size: 10px;
+  font-family: var(--font-mono);
+  color: var(--fg3);
+  min-width: 16px;
+  text-align: right;
+}
+
+/* ===== Expand/Collapse Arrow ===== */
+.expand-arrow {
+  width: 16px; height: 16px;
+  display: flex; align-items: center; justify-content: center;
+  color: var(--fg4);
+  transition: transform 0.20s ease;
+  flex-shrink: 0;
+}
+.expand-arrow svg { width: 10px; height: 10px; }
+.expanded .expand-arrow { transform: rotate(90deg); }
+
+/* ===== Expandable Content (smooth height animation) =====
+ * Usage:
+ *   <div class="exp-body">...</div>
+ * Toggle by adding/removing class 'open' on the PARENT card element
+ * which has class 'exp-card'.
+ *
+ * JS helper: window.toggleCard(el | id)
+ * ===== */
+.exp-card {
+  cursor: pointer;
+  transition: border-color 0.18s ease, box-shadow 0.18s ease;
+}
+.exp-card:hover { border-color: var(--border2); box-shadow: var(--shadow-md); }
+
+/* The expandable body */
+.exp-body {
+  max-height: 0;
+  overflow: hidden;
+  transition: max-height 0.30s cubic-bezier(0.4, 0, 0.2, 1),
+              opacity   0.25s ease,
+              padding   0.25s ease;
+  opacity: 0;
+}
+.exp-card.open .exp-body {
+  max-height: 2000px;   /* large enough for any content */
+  opacity: 1;
+}
+
+/* Arrow indicator inside exp-card */
+.exp-chevron {
+  width: 16px; height: 16px;
+  display: flex; align-items: center; justify-content: center;
+  color: var(--fg4);
+  flex-shrink: 0;
+  transition: transform 0.20s ease, color 0.15s ease;
+}
+.exp-chevron svg { width: 10px; height: 10px; transition: none; }
+.exp-card.open .exp-chevron { transform: rotate(90deg); color: var(--fg3); }
+.exp-card:hover .exp-chevron { color: var(--fg3); }
+
+/* Expand hint footer strip — always visible, shows "展开 / 收起" */
+.exp-hint {
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  gap: 4px;
+  padding: 6px 0 2px;
+  font-size: 10px;
+  color: var(--fg4);
+  letter-spacing: 0.3px;
+  border-top: 1px solid var(--border);
+  margin-top: 10px;
+  user-select: none;
+  transition: color 0.15s ease;
+}
+.exp-hint .exp-hint-icon {
+  display: inline-flex;
+  transition: transform 0.20s ease;
+}
+.exp-card.open .exp-hint .exp-hint-icon { transform: rotate(180deg); }
+.exp-card:hover .exp-hint { color: var(--fg3); }
+.exp-hint-label-open  { display: inline; }
+.exp-hint-label-close { display: none; }
+.exp-card.open .exp-hint-label-open  { display: none; }
+.exp-card.open .exp-hint-label-close { display: inline; }
+
+/* ===== Falsified Indicator ===== */
+.falsified-tag {
+  font-size: 9px;
+  font-family: var(--font-mono);
+  padding: 1px 5px;
+  border-radius: var(--r1);
+  font-weight: 700;
+}
+.falsified-no  { background: rgba(34,197,94,0.10); color: var(--accent); border: 1px solid rgba(34,197,94,0.2); }
+.falsified-yes { background: var(--red-bg); color: var(--red); border: 1px solid var(--red-border); text-decoration: line-through; }
+.falsified-exp { background: var(--orange-bg); color: var(--orange); border: 1px solid rgba(245,158,11,0.3); }
+
+/* ===== Stat Card ===== */
+.stat-card {
+  background: var(--card);
+  border: 1px solid var(--border);
+  border-radius: var(--r3);
+  padding: var(--sp4);
+}
+.stat-card-label {
+  font-size: 10px;
+  color: var(--fg4);
+  text-transform: uppercase;
+  letter-spacing: 0.5px;
+  margin-bottom: var(--sp1);
+}
+.stat-card-value {
+  font-size: var(--font-size-2xl);
+  font-weight: 800;
+  font-family: var(--font-mono);
+  color: var(--fg);
+  line-height: 1.2;
+}
+.stat-card-sub {
+  font-size: 10px;
+  color: var(--fg4);
+  margin-top: 3px;
+}
+.stat-card-accent .stat-card-value { color: var(--accent); }
+
+/* ===== Empty State ===== */
+.empty-state {
+  display: flex;
+  flex-direction: column;
+  align-items: center;
+  padding: var(--sp8) var(--sp4);
+  color: var(--fg4);
+  text-align: center;
+}
+.empty-state-icon {
+  width: 32px; height: 32px;
+  opacity: 0.4;
+  margin-bottom: var(--sp3);
+}
+.empty-state-msg { font-size: var(--font-size-sm); }
+
+/* ===== Loading Skeleton ===== */
+.skeleton {
+  background: linear-gradient(90deg, var(--bg2) 25%, var(--bg3) 50%, var(--bg2) 75%);
+  background-size: 200% 100%;
+  animation: skeleton-shimmer 1.5s infinite;
+  border-radius: var(--r2);
+}
+@keyframes skeleton-shimmer {
+  0% { background-position: 200% 0; }
+  100% { background-position: -200% 0; }
+}
+
+/* ===== Tooltip (CSS only) ===== */
+[data-tip] { position: relative; cursor: help; }
+[data-tip]:hover::after {
+  content: attr(data-tip);
+  position: absolute;
+  bottom: calc(100% + 6px);
+  left: 50%;
+  transform: translateX(-50%);
+  background: var(--fg);
+  color: var(--bg);
+  font-size: 11px;
+  padding: 4px 8px;
+  border-radius: var(--r1);
+  white-space: nowrap;
+  pointer-events: none;
+  z-index: 100;
+  font-weight: 500;
+}
+
+/* ===== Collapsible Section ===== */
+.collapsible-btn {
+  display: flex;
+  align-items: center;
+  gap: var(--sp2);
+  padding: 0;
+  color: var(--fg3);
+  font-size: var(--font-size-xs);
+  text-transform: uppercase;
+  letter-spacing: 0.5px;
+  font-weight: 700;
+  margin-bottom: var(--sp3);
+  transition: color 0.12s;
+}
+.collapsible-btn:hover { color: var(--fg2); }
+.collapsible-content { display: none; }
+.collapsible-content.open { display: block; }
+
+/* ===== Decision Fork ===== */
+.fork-grid {
+  display: grid;
+  gap: var(--sp3);
+  margin-top: var(--sp3);
+}
+.fork-option {
+  background: var(--bg3);
+  border: 1px solid var(--border2);
+  border-radius: var(--r2);
+  padding: var(--sp3);
+  font-size: var(--font-size-sm);
+}
+.fork-option.recommended {
+  border-color: var(--accent-border);
+  background: rgba(34,197,94,0.05);
+}
+.fork-option-label {
+  font-size: 10px;
+  font-weight: 700;
+  color: var(--fg4);
+  margin-bottom: var(--sp1);
+  font-family: var(--font-mono);
+  text-transform: uppercase;
+  letter-spacing: 0.3px;
+}
+.fork-option.recommended .fork-option-label { color: var(--accent); }
+.fork-option-body { color: var(--fg2); line-height: 1.6; }
